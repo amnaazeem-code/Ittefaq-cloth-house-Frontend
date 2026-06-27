@@ -49,22 +49,22 @@ export const InventoryPage = () => {
     <div className="flex flex-col gap-8 font-sans">
       
       {/* Header */}
-      <div className="flex justify-between items-center border-b border-brand-cream-darker pb-6">
+      <div className="flex justify-between items-center border-b border-brand-sand-50-darker pb-6">
         <div>
-          <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Inventory Logistics</h1>
-          <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">Adjust variant stock limits</p>
+          <h1 className="text-3xl font-serif font-bold text-brand-forest">Inventory Logistics</h1>
+          <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">Adjust variant stock limits</p>
         </div>
       </div>
 
       {/* Grid listing */}
-      <div className="bg-white border border-brand-cream-darker rounded-brand shadow-soft overflow-hidden">
+      <div className="bg-white border border-brand-sand-50-darker rounded-brand shadow-soft overflow-hidden">
         {loading ? (
           <div className="py-12 text-center text-xs font-semibold">Loading logistics table...</div>
         ) : products.length > 0 ? (
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left">
               <thead>
-                <tr className="bg-brand-cream/40 border-b border-brand-cream-darker text-[10px] uppercase font-bold text-brand-charcoal/60 font-sans">
+                <tr className="bg-brand-sand-50/40 border-b border-brand-sand-50-darker text-[10px] uppercase font-bold text-brand-forest/60 font-sans">
                   <th className="py-3 px-6">Product</th>
                   <th className="py-3 px-6">Size / Option</th>
                   <th className="py-3 px-6">Color</th>
@@ -72,14 +72,14 @@ export const InventoryPage = () => {
                   <th className="py-3 px-6 w-32">Adjust Stock</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-brand-cream-darker">
+              <tbody className="divide-y divide-brand-sand-50-darker">
                 {products.flatMap((product) =>
                   product.variants.map((v, vIdx) => (
-                    <tr key={`${product._id}-${vIdx}`} className="hover:bg-brand-cream/20">
+                    <tr key={`${product._id}-${vIdx}`} className="hover:bg-brand-sand-50/20">
                       <td className="py-3.5 px-6">
                         <div className="flex flex-col gap-0.5">
-                          <span className="font-bold text-brand-charcoal">{product.name}</span>
-                          <span className="text-[10px] text-brand-charcoal/50 uppercase font-semibold">{product.category}</span>
+                          <span className="font-bold text-brand-forest">{product.name}</span>
+                          <span className="text-[10px] text-brand-forest/50 uppercase font-semibold">{product.category}</span>
                         </div>
                       </td>
                       <td className="py-3.5 px-6 font-semibold">{v.size}</td>
@@ -94,7 +94,7 @@ export const InventoryPage = () => {
                           className={`w-20 px-2.5 py-1.5 border rounded-brand text-xs font-bold text-center ${
                             v.stock <= 5 
                               ? 'border-red-300 bg-red-50/20 text-red-600 focus:border-red-500' 
-                              : 'border-[#E5E1D8] focus:border-brand-gold'
+                              : 'border-[#E5E1D8] focus:border-brand-tan'
                           }`}
                         />
                       </td>
@@ -105,7 +105,7 @@ export const InventoryPage = () => {
             </table>
           </div>
         ) : (
-          <div className="py-12 text-center text-xs text-brand-charcoal/50">No catalog products found.</div>
+          <div className="py-12 text-center text-xs text-brand-forest/50">No catalog products found.</div>
         )}
       </div>
 

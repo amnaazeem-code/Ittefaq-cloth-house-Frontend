@@ -40,10 +40,10 @@ export const CouponsPage = () => {
     <div className="flex flex-col gap-8 font-sans">
       
       {/* Header */}
-      <div className="flex justify-between items-center border-b border-brand-cream-darker pb-6">
+      <div className="flex justify-between items-center border-b border-brand-sand-50-darker pb-6">
         <div>
-          <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Promo Coupons</h1>
-          <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">Manage checkouts discount codes</p>
+          <h1 className="text-3xl font-serif font-bold text-brand-forest">Promo Coupons</h1>
+          <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">Manage checkouts discount codes</p>
         </div>
         <Link to="/admin/coupons/new">
           <Button variant="gold" className="text-xs font-bold uppercase tracking-wider">
@@ -53,14 +53,14 @@ export const CouponsPage = () => {
       </div>
 
       {/* Table grid */}
-      <div className="bg-white border border-brand-cream-darker rounded-brand shadow-soft overflow-hidden">
+      <div className="bg-white border border-brand-sand-50-darker rounded-brand shadow-soft overflow-hidden">
         {loading ? (
           <div className="py-12 text-center text-xs font-semibold">Loading coupons grid...</div>
         ) : coupons.length > 0 ? (
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left">
               <thead>
-                <tr className="bg-brand-cream/40 border-b border-brand-cream-darker text-[10px] uppercase font-bold text-brand-charcoal/60">
+                <tr className="bg-brand-sand-50/40 border-b border-brand-sand-50-darker text-[10px] uppercase font-bold text-brand-forest/60">
                   <th className="py-3 px-6">Coupon Code</th>
                   <th className="py-3 px-6">Discount</th>
                   <th className="py-3 px-6">Expiry Date</th>
@@ -70,10 +70,10 @@ export const CouponsPage = () => {
                   <th className="py-3 px-6">Action</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-brand-cream-darker">
+              <tbody className="divide-y divide-brand-sand-50-darker">
                 {coupons.map((c) => (
-                  <tr key={c._id} className="hover:bg-brand-cream/20">
-                    <td className="py-3 px-6 font-bold uppercase text-brand-gold">{c.code}</td>
+                  <tr key={c._id} className="hover:bg-brand-sand-50/20">
+                    <td className="py-3 px-6 font-bold uppercase text-brand-tan">{c.code}</td>
                     <td className="py-3 px-6 font-semibold">
                       {c.discountType === 'percentage' ? `${c.discountValue}% Off` : `${formatCurrency(c.discountValue)} Off`}
                     </td>
@@ -92,7 +92,7 @@ export const CouponsPage = () => {
                       </span>
                     </td>
                     <td className="py-3 px-6 flex items-center gap-3">
-                      <Link to={`/admin/coupons/edit/${c._id}`} className="text-brand-gold font-bold hover:underline">
+                      <Link to={`/admin/coupons/edit/${c._id}`} className="text-brand-tan font-bold hover:underline">
                         Edit
                       </Link>
                       <button
@@ -108,7 +108,7 @@ export const CouponsPage = () => {
             </table>
           </div>
         ) : (
-          <div className="py-12 text-center text-xs text-brand-charcoal/50">No coupons created currently.</div>
+          <div className="py-12 text-center text-xs text-brand-forest/50">No coupons created currently.</div>
         )}
       </div>
 

@@ -15,7 +15,7 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="bg-brand-charcoal text-[#CCCCCC] font-sans border-t-2 border-brand-gold mt-20">
+    <footer className="bg-brand-forest text-[#CCCCCC] font-sans border-t-2 border-brand-tan mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           
@@ -25,7 +25,7 @@ export const Footer = () => {
               <span className="font-serif text-2xl font-bold tracking-[4px] text-white">
                 ITTEFAQ
               </span>
-              <span className="text-[10px] uppercase tracking-[2px] font-semibold text-brand-gold -mt-0.5">
+              <span className="text-[10px] uppercase tracking-[2px] font-semibold text-brand-tan -mt-0.5">
                 Clothing House
               </span>
             </Link>
@@ -33,9 +33,9 @@ export const Footer = () => {
               Timeless designs, classic weaves, and high quality unstitched & stitched garments. Rooted in traditional craftsmanship, tailored for modern style.
             </p>
             <div className="flex items-center gap-4 mt-2 text-white">
-              <a href="#" className="hover:text-brand-gold transition-colors"><IoLogoFacebook size={18} /></a>
-              <a href="#" className="hover:text-brand-gold transition-colors"><IoLogoInstagram size={18} /></a>
-              <a href="#" className="hover:text-brand-gold transition-colors"><IoLogoYoutube size={18} /></a>
+              <a href="#" className="hover:text-brand-tan transition-colors"><IoLogoFacebook size={18} /></a>
+              <a href="#" className="hover:text-brand-tan transition-colors"><IoLogoInstagram size={18} /></a>
+              <a href="#" className="hover:text-brand-tan transition-colors"><IoLogoYoutube size={18} /></a>
             </div>
           </div>
 
@@ -43,11 +43,11 @@ export const Footer = () => {
           <div>
             <h4 className="text-white text-xs font-bold uppercase tracking-widest mb-6">Customer Service</h4>
             <ul className="flex flex-col gap-3.5 text-xs text-[#999999]">
-              <li><Link to="/faqs" className="hover:text-brand-gold transition-colors">FAQs</Link></li>
-              <li><Link to="/shipping-policy" className="hover:text-brand-gold transition-colors">Shipping & Returns</Link></li>
-              <li><Link to="/contact" className="hover:text-brand-gold transition-colors">Store Locator</Link></li>
-              <li><Link to="/terms-conditions" className="hover:text-brand-gold transition-colors">Terms of Service</Link></li>
-              <li><Link to="/privacy-policy" className="hover:text-brand-gold transition-colors">Privacy Policy</Link></li>
+              <li><Link to="/faqs" className="hover:text-brand-tan transition-colors">FAQs</Link></li>
+              <li><Link to="/shipping-policy" className="hover:text-brand-tan transition-colors">Shipping & Returns</Link></li>
+              <li><Link to="/contact" className="hover:text-brand-tan transition-colors">Store Locator</Link></li>
+              <li><Link to="/terms-conditions" className="hover:text-brand-tan transition-colors">Terms of Service</Link></li>
+              <li><Link to="/privacy-policy" className="hover:text-brand-tan transition-colors">Privacy Policy</Link></li>
             </ul>
           </div>
 
@@ -55,10 +55,10 @@ export const Footer = () => {
           <div>
             <h4 className="text-white text-xs font-bold uppercase tracking-widest mb-6">Collections</h4>
             <ul className="flex flex-col gap-3.5 text-xs text-[#999999]">
-              <li><Link to="/shop?category=Women&type=Stitched" className="hover:text-brand-gold transition-colors">Women Stitched</Link></li>
-              <li><Link to="/shop?category=Women&type=Unstitched" className="hover:text-brand-gold transition-colors">Women Unstitched</Link></li>
-              <li><Link to="/shop?category=Men&type=Unstitched" className="hover:text-brand-gold transition-colors">Men Unstitched Fabrics</Link></li>
-              <li><Link to="/shop?category=Accessories" className="hover:text-brand-gold transition-colors">Bags & Accessories</Link></li>
+              <li><Link to="/shop?category=Women&type=Stitched" className="hover:text-brand-tan transition-colors">Women Stitched</Link></li>
+              <li><Link to="/shop?category=Women&type=Unstitched" className="hover:text-brand-tan transition-colors">Women Unstitched</Link></li>
+              <li><Link to="/shop?category=Men&type=Unstitched" className="hover:text-brand-tan transition-colors">Men Unstitched Fabrics</Link></li>
+              <li><Link to="/shop?category=Accessories" className="hover:text-brand-tan transition-colors">Bags & Accessories</Link></li>
             </ul>
           </div>
 
@@ -75,11 +75,11 @@ export const Footer = () => {
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Enter your email address"
                 required
-                className="w-full px-4 py-3 bg-[#1C1C1C] border border-[#3A3A3A] rounded-brand text-xs text-white placeholder-gray-500 focus:border-brand-gold focus:ring-0"
+                className="w-full px-4 py-3 bg-[#1C1C1C] border border-[#3A3A3A] rounded-brand text-xs text-white placeholder-gray-500 focus:border-brand-tan focus:ring-0"
               />
               <button
                 type="submit"
-                className="absolute right-3 text-brand-gold hover:text-white transition-colors"
+                className="absolute right-3 text-brand-tan hover:text-white transition-colors"
               >
                 <IoMailOutline size={18} />
               </button>

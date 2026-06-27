@@ -52,14 +52,14 @@ export const WishlistPage = () => {
   if (loading) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-20 flex justify-center items-center">
-        <span className="w-8 h-8 border-4 border-brand-gold border-t-transparent rounded-full animate-spin"></span>
+        <span className="w-8 h-8 border-4 border-brand-tan border-t-transparent rounded-full animate-spin"></span>
       </div>
     );
   }
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 font-sans text-left">
-      <h1 className="text-3xl font-serif font-bold text-brand-charcoal mb-10">My Wishlist</h1>
+      <h1 className="text-3xl font-serif font-bold text-brand-forest mb-10">My Wishlist</h1>
 
       {wishlistIds.length > 0 ? (
         // Standard grid using wishlistIds if they contain product models
@@ -72,12 +72,12 @@ export const WishlistPage = () => {
           })}
         </div>
       ) : (
-        <div className="text-center py-20 bg-white border border-brand-cream-darker rounded-brand">
-          <h3 className="font-serif text-lg font-bold text-brand-charcoal">Your Wishlist is Empty</h3>
-          <p className="text-xs text-brand-charcoal/60 mt-2 mb-8">Save items from our catalog to keep track of your favorites.</p>
+        <div className="text-center py-20 bg-white border border-brand-sand-50-darker rounded-brand">
+          <h3 className="font-serif text-lg font-bold text-brand-forest">Your Wishlist is Empty</h3>
+          <p className="text-xs text-brand-forest/60 mt-2 mb-8">Save items from our catalog to keep track of your favorites.</p>
           <Link
             to="/shop"
-            className="inline-block px-8 py-3 bg-brand-charcoal text-white text-xs font-bold uppercase tracking-widest rounded-brand hover:bg-brand-gold hover:text-brand-charcoal transition-all"
+            className="inline-block px-8 py-3 bg-brand-forest text-white text-xs font-bold uppercase tracking-widest rounded-brand hover:bg-brand-tan hover:text-brand-forest transition-all"
           >
             Go to Shop
           </Link>

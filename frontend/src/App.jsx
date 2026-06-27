@@ -48,8 +48,8 @@ const SalesReportPage = lazy(() => import('./admin/SalesReportPage'));
 
 function App() {
   const loadingFallback = (
-    <div className="min-h-screen flex items-center justify-center bg-brand-cream">
-      <span className="w-8 h-8 border-4 border-brand-gold border-t-transparent rounded-full animate-spin"></span>
+    <div className="min-h-screen flex items-center justify-center bg-brand-sand-50">
+      <span className="w-8 h-8 border-4 border-brand-tan border-t-transparent rounded-full animate-spin"></span>
     </div>
   );
 

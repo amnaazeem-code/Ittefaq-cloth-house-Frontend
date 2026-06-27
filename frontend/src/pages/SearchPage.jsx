@@ -29,10 +29,10 @@ export const SearchPage = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 font-sans text-left">
-      <h1 className="text-3xl font-serif font-bold text-brand-charcoal mb-4">
+      <h1 className="text-3xl font-serif font-bold text-brand-forest mb-4">
         Search Results
       </h1>
-      <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-semibold mb-8">
+      <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-semibold mb-8">
         Query: &quot;{query}&quot;
       </p>
 
@@ -47,9 +47,9 @@ export const SearchPage = () => {
           ))}
         </div>
       ) : (
-        <div className="text-center py-20 bg-white border border-brand-cream-darker rounded-brand">
-          <p className="text-xs text-brand-charcoal/60">No products matched your search.</p>
-          <Link to="/shop" className="mt-4 inline-block text-xs font-bold uppercase tracking-wider text-brand-gold underline">
+        <div className="text-center py-20 bg-white border border-brand-sand-50-darker rounded-brand">
+          <p className="text-xs text-brand-forest/60">No products matched your search.</p>
+          <Link to="/shop" className="mt-4 inline-block text-xs font-bold uppercase tracking-wider text-brand-tan underline">
             Browse Shop catalog
           </Link>
         </div>

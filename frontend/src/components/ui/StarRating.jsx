@@ -25,7 +25,7 @@ export const StarRating = ({
           onClick={() => onChange(starValue)}
           onMouseEnter={() => setHoverRating(starValue)}
           onMouseLeave={() => setHoverRating(null)}
-          className="text-brand-gold focus:outline-none transition-transform hover:scale-110"
+          className="text-brand-tan focus:outline-none transition-transform hover:scale-110"
         >
           {starValue <= displayRating ? (
             <IoStar size={size} />
@@ -40,7 +40,7 @@ export const StarRating = ({
       const isHalf = !isFull && rating >= starValue - 0.5;
 
       stars.push(
-        <span key={i} className="text-brand-gold">
+        <span key={i} className="text-brand-tan">
           {isFull ? (
             <IoStar size={size} />
           ) : isHalf ? (

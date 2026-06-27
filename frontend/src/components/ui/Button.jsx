@@ -14,11 +14,11 @@ export const Button = ({
   const baseStyle = "px-6 py-3 font-medium text-sm tracking-wide rounded-brand transition-all duration-300 flex items-center justify-center gap-2 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed";
   
   const variants = {
-    primary: "bg-brand-charcoal text-white hover:bg-brand-gold hover:text-brand-charcoal focus:ring-brand-gold",
-    secondary: "bg-transparent text-brand-charcoal border border-brand-charcoal hover:bg-brand-charcoal hover:text-white focus:ring-brand-charcoal",
-    gold: "bg-brand-gold text-brand-charcoal hover:bg-brand-charcoal hover:text-white focus:ring-brand-gold",
+    primary: "bg-brand-forest text-white hover:bg-brand-tan hover:text-brand-forest focus:ring-brand-tan",
+    secondary: "bg-transparent text-brand-forest border border-brand-forest hover:bg-brand-forest hover:text-white focus:ring-brand-forest",
+    gold: "bg-brand-tan text-brand-forest hover:bg-brand-forest hover:text-white focus:ring-brand-tan",
     danger: "bg-red-600 text-white hover:bg-red-700 focus:ring-red-500",
-    ghost: "bg-transparent text-brand-charcoal hover:bg-brand-cream-darker focus:ring-brand-charcoal",
+    ghost: "bg-transparent text-brand-forest hover:bg-brand-sand-50-darker focus:ring-brand-forest",
   };
 
   const currentVariant = variants[variant] || variants.primary;

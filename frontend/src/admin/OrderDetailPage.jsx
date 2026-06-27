@@ -85,8 +85,8 @@ export const OrderDetailPage = () => {
   if (!order) {
     return (
       <div className="py-10 text-center font-sans text-xs">
-        <p className="text-brand-charcoal/50">Order record not found</p>
-        <Link to="/admin/orders" className="text-brand-gold underline font-bold mt-2 inline-block">Back to ledger</Link>
+        <p className="text-brand-forest/50">Order record not found</p>
+        <Link to="/admin/orders" className="text-brand-tan underline font-bold mt-2 inline-block">Back to ledger</Link>
       </div>
     );
   }
@@ -99,10 +99,10 @@ export const OrderDetailPage = () => {
     <div className="flex flex-col gap-8 font-sans text-left">
       
       {/* Header */}
-      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-brand-cream-darker pb-6 gap-4">
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-brand-sand-50-darker pb-6 gap-4">
         <div>
-          <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Order Record Details</h1>
-          <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">
+          <h1 className="text-3xl font-serif font-bold text-brand-forest">Order Record Details</h1>
+          <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">
             Order Number: {order.orderNumber}
           </p>
         </div>
@@ -112,7 +112,7 @@ export const OrderDetailPage = () => {
           href={getInvoiceUrl(order._id)}
           target="_blank"
           rel="noopener noreferrer"
-          className="px-6 py-3 bg-brand-charcoal hover:bg-brand-gold text-white hover:text-brand-charcoal font-bold text-xs uppercase tracking-wider rounded-brand transition-all"
+          className="px-6 py-3 bg-brand-forest hover:bg-brand-tan text-white hover:text-brand-forest font-bold text-xs uppercase tracking-wider rounded-brand transition-all"
         >
           Download PDF Invoice
         </a>
@@ -124,46 +124,46 @@ export const OrderDetailPage = () => {
         <div className="lg:col-span-8 flex flex-col gap-6">
           
           {/* Order items lists */}
-          <div className="bg-white border border-brand-cream-darker rounded-brand p-6 shadow-soft">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal border-b border-brand-cream-darker pb-3 mb-4">
+          <div className="bg-white border border-brand-sand-50-darker rounded-brand p-6 shadow-soft">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest border-b border-brand-sand-50-darker pb-3 mb-4">
               Items Ordered
             </h3>
             <div className="flex flex-col gap-4">
               {order.items.map((item, idx) => (
-                <div key={idx} className="flex gap-4 items-center border-b border-brand-cream-darker pb-4 last:border-b-0 last:pb-0">
+                <div key={idx} className="flex gap-4 items-center border-b border-brand-sand-50-darker pb-4 last:border-b-0 last:pb-0">
                   <img
                     src={item.image}
                     alt={item.name}
-                    className="w-10 h-12 object-cover rounded bg-brand-cream-darker flex-shrink-0"
+                    className="w-10 h-12 object-cover rounded bg-brand-sand-50-darker flex-shrink-0"
                   />
                   <div className="flex-grow text-xs">
-                    <p className="font-bold text-brand-charcoal">{item.name}</p>
-                    <p className="text-[10px] text-brand-charcoal/50 uppercase font-bold mt-0.5">
+                    <p className="font-bold text-brand-forest">{item.name}</p>
+                    <p className="text-[10px] text-brand-forest/50 uppercase font-bold mt-0.5">
                       Opt: {item.color} / {item.size} × {item.qty}
                     </p>
                   </div>
-                  <span className="font-bold text-brand-charcoal text-xs">{formatCurrency(item.price * item.qty)}</span>
+                  <span className="font-bold text-brand-forest text-xs">{formatCurrency(item.price * item.qty)}</span>
                 </div>
               ))}
             </div>
 
             {/* Totals */}
-            <div className="border-t border-brand-cream-darker pt-4 mt-6 flex flex-col gap-2 text-xs">
+            <div className="border-t border-brand-sand-50-darker pt-4 mt-6 flex flex-col gap-2 text-xs">
               <div className="flex justify-between">
-                <span className="text-brand-charcoal/60">Subtotal</span>
+                <span className="text-brand-forest/60">Subtotal</span>
                 <span>{formatCurrency(order.subtotal)}</span>
               </div>
               <div className="flex justify-between">
-                <span className="text-brand-charcoal/60">Shipping</span>
+                <span className="text-brand-forest/60">Shipping</span>
                 <span>{formatCurrency(order.shippingCost)}</span>
               </div>
               {order.discount > 0 && (
-                <div className="flex justify-between text-brand-gold font-bold">
+                <div className="flex justify-between text-brand-tan font-bold">
                   <span>Discount</span>
                   <span>- {formatCurrency(order.discount)}</span>
                 </div>
               )}
-              <div className="border-t border-brand-cream-darker pt-3 mt-2 flex justify-between font-bold text-sm text-brand-charcoal">
+              <div className="border-t border-brand-sand-50-darker pt-3 mt-2 flex justify-between font-bold text-sm text-brand-forest">
                 <span>Total Amount</span>
                 <span>{formatCurrency(order.totalAmount)}</span>
               </div>
@@ -171,19 +171,19 @@ export const OrderDetailPage = () => {
           </div>
 
           {/* Customer Address Details */}
-          <div className="bg-white border border-brand-cream-darker rounded-brand p-6 shadow-soft text-xs">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal border-b border-brand-cream-darker pb-3 mb-4">
+          <div className="bg-white border border-brand-sand-50-darker rounded-brand p-6 shadow-soft text-xs">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest border-b border-brand-sand-50-darker pb-3 mb-4">
               Shipping & Customer Info
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="flex flex-col gap-2">
-                <p className="font-bold uppercase text-[10px] text-brand-charcoal/55">Customer Details</p>
+                <p className="font-bold uppercase text-[10px] text-brand-forest/55">Customer Details</p>
                 <p><strong>Name:</strong> {customerName}</p>
                 <p><strong>Email:</strong> {customerEmail}</p>
                 <p><strong>Phone:</strong> {customerPhone}</p>
               </div>
               <div className="flex flex-col gap-2">
-                <p className="font-bold uppercase text-[10px] text-brand-charcoal/55">Address</p>
+                <p className="font-bold uppercase text-[10px] text-brand-forest/55">Address</p>
                 <p>{order.shippingAddress.addressLine1}</p>
                 {order.shippingAddress.addressLine2 && <p>{order.shippingAddress.addressLine2}</p>}
                 <p>{order.shippingAddress.city}, {order.shippingAddress.province}</p>
@@ -198,13 +198,13 @@ export const OrderDetailPage = () => {
         <div className="lg:col-span-4 flex flex-col gap-6">
           
           {/* Action triggers */}
-          <div className="bg-white border border-brand-cream-darker rounded-brand p-6 shadow-soft flex flex-col gap-4 text-xs">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal border-b border-brand-cream-darker pb-3">
+          <div className="bg-white border border-brand-sand-50-darker rounded-brand p-6 shadow-soft flex flex-col gap-4 text-xs">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest border-b border-brand-sand-50-darker pb-3">
               Order Controls
             </h3>
             
             <div className="flex flex-col gap-2.5">
-              <p className="font-bold text-[10px] text-brand-charcoal/50 uppercase">Current Status</p>
+              <p className="font-bold text-[10px] text-brand-forest/50 uppercase">Current Status</p>
               <div className="flex items-center justify-between">
                 <Badge status={order.orderStatus} />
               </div>
@@ -212,8 +212,8 @@ export const OrderDetailPage = () => {
 
             {/* MANUAL CONFIRMATION WORKFLOW: ONLY SHOW FOR PENDING CONFIRMATION */}
             {order.orderStatus === 'Pending Confirmation' ? (
-              <div className="border-t border-brand-cream-darker pt-4 mt-2">
-                <p className="text-xs text-brand-charcoal/60 leading-relaxed mb-4">
+              <div className="border-t border-brand-sand-50-darker pt-4 mt-2">
+                <p className="text-xs text-brand-forest/60 leading-relaxed mb-4">
                   Manual confirm reviews fabric stock and unlocks automatic customer email confirmation.
                 </p>
                 <Button
@@ -227,27 +227,27 @@ export const OrderDetailPage = () => {
               </div>
             ) : (
               // Status Stepper updates
-              <div className="flex flex-col gap-3.5 border-t border-brand-cream-darker pt-4 mt-2">
-                <p className="font-bold text-[10px] text-brand-charcoal/50 uppercase">Move Status to:</p>
+              <div className="flex flex-col gap-3.5 border-t border-brand-sand-50-darker pt-4 mt-2">
+                <p className="font-bold text-[10px] text-brand-forest/50 uppercase">Move Status to:</p>
                 <div className="flex gap-2">
                   <button
                     disabled={updating || order.orderStatus === 'Processing'}
                     onClick={() => handleStatusChange('Processing')}
-                    className="flex-1 py-2 bg-brand-cream hover:bg-brand-cream-darker border border-[#E5E1D8] font-bold uppercase tracking-wider rounded text-[9px] disabled:opacity-30"
+                    className="flex-1 py-2 bg-brand-sand-50 hover:bg-brand-sand-50-darker border border-[#E5E1D8] font-bold uppercase tracking-wider rounded text-[9px] disabled:opacity-30"
                   >
                     Processing
                   </button>
                   <button
                     disabled={updating || order.orderStatus === 'Shipped'}
                     onClick={() => handleStatusChange('Shipped')}
-                    className="flex-1 py-2 bg-brand-cream hover:bg-brand-cream-darker border border-[#E5E1D8] font-bold uppercase tracking-wider rounded text-[9px] disabled:opacity-30"
+                    className="flex-1 py-2 bg-brand-sand-50 hover:bg-brand-sand-50-darker border border-[#E5E1D8] font-bold uppercase tracking-wider rounded text-[9px] disabled:opacity-30"
                   >
                     Shipped
                   </button>
                   <button
                     disabled={updating || order.orderStatus === 'Delivered'}
                     onClick={() => handleStatusChange('Delivered')}
-                    className="flex-1 py-2 bg-brand-cream hover:bg-brand-cream-darker border border-[#E5E1D8] font-bold uppercase tracking-wider rounded text-[9px] disabled:opacity-30"
+                    className="flex-1 py-2 bg-brand-sand-50 hover:bg-brand-sand-50-darker border border-[#E5E1D8] font-bold uppercase tracking-wider rounded text-[9px] disabled:opacity-30"
                   >
                     Delivered
                   </button>
@@ -257,8 +257,8 @@ export const OrderDetailPage = () => {
 
             {/* Courier Tracking form */}
             {order.orderStatus !== 'Pending Confirmation' && (
-              <form onSubmit={handleTrackingSubmit} className="border-t border-brand-cream-darker pt-4 mt-2">
-                <p className="font-bold text-[10px] text-brand-charcoal/50 uppercase mb-2">Tracking Code</p>
+              <form onSubmit={handleTrackingSubmit} className="border-t border-brand-sand-50-darker pt-4 mt-2">
+                <p className="font-bold text-[10px] text-brand-forest/50 uppercase mb-2">Tracking Code</p>
                 <div className="flex gap-2">
                   <input
                     type="text"

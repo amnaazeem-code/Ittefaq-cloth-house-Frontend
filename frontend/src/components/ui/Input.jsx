@@ -12,7 +12,7 @@ export const Input = forwardRef(({
   return (
     <div className={`w-full mb-4 ${className}`}>
       {label && (
-        <label htmlFor={id} className="block text-xs font-semibold text-brand-charcoal/80 uppercase tracking-wider mb-2">
+        <label htmlFor={id} className="block text-xs font-semibold text-brand-forest/80 uppercase tracking-wider mb-2">
           {label} {required && <span className="text-red-500">*</span>}
         </label>
       )}
@@ -21,8 +21,8 @@ export const Input = forwardRef(({
         type={type}
         id={id}
         className={`w-full px-4 py-3 bg-white border ${
-          error ? 'border-red-500 focus:ring-red-500 focus:border-red-500' : 'border-[#E5E1D8] focus:ring-brand-gold focus:border-brand-gold'
-        } rounded-brand text-brand-charcoal text-sm transition-all duration-300`}
+          error ? 'border-red-500 focus:ring-red-500 focus:border-red-500' : 'border-[#E5E1D8] focus:ring-brand-tan focus:border-brand-tan'
+        } rounded-brand text-brand-forest text-sm transition-all duration-300`}
         {...props}
       />
       {error && (

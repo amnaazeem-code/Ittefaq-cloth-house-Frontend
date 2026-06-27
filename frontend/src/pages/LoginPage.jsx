@@ -34,10 +34,10 @@ export const LoginPage = () => {
 
   return (
     <div className="max-w-md mx-auto px-4 py-20 font-sans text-left">
-      <div className="bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft">
+      <div className="bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Login</h1>
-          <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">
+          <h1 className="text-3xl font-serif font-bold text-brand-forest">Login</h1>
+          <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">
             Access your boutique account
           </p>
         </div>
@@ -53,8 +53,8 @@ export const LoginPage = () => {
           />
           <div>
             <div className="flex justify-between items-center mb-2">
-              <label className="block text-xs font-semibold text-brand-charcoal/80 uppercase tracking-wider">Password</label>
-              <Link to="/forgot-password" className="text-xs text-brand-gold font-bold hover:underline">Forgot?</Link>
+              <label className="block text-xs font-semibold text-brand-forest/80 uppercase tracking-wider">Password</label>
+              <Link to="/forgot-password" className="text-xs text-brand-tan font-bold hover:underline">Forgot?</Link>
             </div>
             <input
               type="password"
@@ -62,7 +62,7 @@ export const LoginPage = () => {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••"
-              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] focus:border-brand-gold focus:ring-0 rounded-brand text-brand-charcoal text-sm"
+              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] focus:border-brand-tan focus:ring-0 rounded-brand text-brand-forest text-sm"
             />
           </div>
 
@@ -71,9 +71,9 @@ export const LoginPage = () => {
           </Button>
         </form>
 
-        <div className="text-center mt-6 text-xs text-brand-charcoal/60">
+        <div className="text-center mt-6 text-xs text-brand-forest/60">
           Don&apos;t have a boutique account?{' '}
-          <Link to="/signup" className="text-brand-gold font-bold underline hover:text-brand-charcoal transition-colors">
+          <Link to="/signup" className="text-brand-tan font-bold underline hover:text-brand-forest transition-colors">
             Register Now
           </Link>
         </div>

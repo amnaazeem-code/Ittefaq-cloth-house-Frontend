@@ -89,7 +89,7 @@ export const ProductDetailPage = () => {
   if (loading) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-20 flex justify-center items-center">
-        <span className="w-10 h-10 border-4 border-brand-gold border-t-transparent rounded-full animate-spin"></span>
+        <span className="w-10 h-10 border-4 border-brand-tan border-t-transparent rounded-full animate-spin"></span>
       </div>
     );
   }
@@ -98,7 +98,7 @@ export const ProductDetailPage = () => {
     return (
       <div className="max-w-7xl mx-auto px-4 py-20 text-center font-sans">
         <h2 className="text-xl font-serif font-bold">Product not found</h2>
-        <Link to="/shop" className="mt-4 inline-block text-brand-gold underline font-bold">Back to shop</Link>
+        <Link to="/shop" className="mt-4 inline-block text-brand-tan underline font-bold">Back to shop</Link>
       </div>
     );
   }
@@ -197,7 +197,7 @@ export const ProductDetailPage = () => {
         
         {/* Left Column: Image Gallery */}
         <div className="lg:col-span-7 flex flex-col md:flex-row-reverse gap-4">
-          <div className="flex-grow aspect-[3/4] bg-brand-cream-darker rounded-brand overflow-hidden relative">
+          <div className="flex-grow aspect-[3/4] bg-brand-sand-50-darker rounded-brand overflow-hidden relative">
             <Zoom>
               <img
                 src={activeImage}
@@ -213,8 +213,8 @@ export const ProductDetailPage = () => {
               <button
                 key={idx}
                 onClick={() => setActiveImage(img)}
-                className={`w-20 h-24 aspect-[3/4] flex-shrink-0 bg-brand-cream-darker rounded overflow-hidden border-2 transition-all ${
-                  activeImage === img ? 'border-brand-gold' : 'border-transparent opacity-70 hover:opacity-100'
+                className={`w-20 h-24 aspect-[3/4] flex-shrink-0 bg-brand-sand-50-darker rounded overflow-hidden border-2 transition-all ${
+                  activeImage === img ? 'border-brand-tan' : 'border-transparent opacity-70 hover:opacity-100'
                 }`}
               >
                 <img src={img} alt="Thumbnail view" className="w-full h-full object-cover object-top" />
@@ -226,15 +226,15 @@ export const ProductDetailPage = () => {
         {/* Right Column: Details & Actions */}
         <div className="lg:col-span-5 flex flex-col gap-6">
           <div className="flex flex-col gap-1.5">
-            <span className="text-[10px] uppercase font-bold tracking-[2px] text-brand-gold">
+            <span className="text-[10px] uppercase font-bold tracking-[2px] text-brand-tan">
               {product.category} {product.type ? `· ${product.type}` : ''}
             </span>
-            <h1 className="text-3xl font-serif font-bold text-brand-charcoal leading-tight">
+            <h1 className="text-3xl font-serif font-bold text-brand-forest leading-tight">
               {product.name}
             </h1>
             <div className="flex items-center gap-3 mt-1">
               <StarRating rating={product.rating} />
-              <span className="text-xs text-brand-charcoal/50 font-semibold">({product.numReviews} Reviews)</span>
+              <span className="text-xs text-brand-forest/50 font-semibold">({product.numReviews} Reviews)</span>
             </div>
           </div>
 
@@ -242,26 +242,26 @@ export const ProductDetailPage = () => {
           <div className="flex items-center gap-4">
             {hasDiscount ? (
               <>
-                <span className="text-2xl font-bold text-brand-gold">
+                <span className="text-2xl font-bold text-brand-tan">
                   {formatCurrency(product.discountPrice)}
                 </span>
-                <span className="text-base text-brand-charcoal/45 line-through">
+                <span className="text-base text-brand-forest/45 line-through">
                   {formatCurrency(product.price)}
                 </span>
               </>
             ) : (
-              <span className="text-2xl font-bold text-brand-charcoal">
+              <span className="text-2xl font-bold text-brand-forest">
                 {formatCurrency(product.price)}
               </span>
             )}
           </div>
 
-          <div className="border-t border-b border-brand-cream-darker py-4">
-            <p className="text-sm text-brand-charcoal/80 leading-relaxed">
+          <div className="border-t border-b border-brand-sand-50-darker py-4">
+            <p className="text-sm text-brand-forest/80 leading-relaxed">
               {product.description}
             </p>
             {product.fabric && (
-              <p className="text-xs font-semibold text-brand-charcoal/60 mt-3 uppercase tracking-wider">
+              <p className="text-xs font-semibold text-brand-forest/60 mt-3 uppercase tracking-wider">
                 Fabric: {product.fabric}
               </p>
             )}
@@ -272,7 +272,7 @@ export const ProductDetailPage = () => {
             
             {/* Color Select */}
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal/80 mb-3">Color: {selectedColor}</h4>
+              <h4 className="text-xs font-bold uppercase tracking-widest text-brand-forest/80 mb-3">Color: {selectedColor}</h4>
               <div className="flex gap-2">
                 {availableColors.map((color) => {
                   const hex = product.variants.find(v => v.color === color)?.colorHex || '#000000';
@@ -292,7 +292,7 @@ export const ProductDetailPage = () => {
                       style={{ backgroundColor: hex }}
                       className={`w-8 h-8 rounded-full border-2 transition-all ${
                         selectedColor === color 
-                          ? 'border-brand-gold scale-110 shadow-soft' 
+                          ? 'border-brand-tan scale-110 shadow-soft' 
                           : 'border-white hover:scale-105'
                       }`}
                     />
@@ -304,10 +304,10 @@ export const ProductDetailPage = () => {
             {/* Size Select */}
             <div>
               <div className="flex justify-between items-center mb-3">
-                <h4 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal/80">Size: {selectedSize}</h4>
+                <h4 className="text-xs font-bold uppercase tracking-widest text-brand-forest/80">Size: {selectedSize}</h4>
                 <button
                   onClick={() => setIsSizeGuideOpen(true)}
-                  className="text-xs text-brand-gold underline font-bold"
+                  className="text-xs text-brand-tan underline font-bold"
                 >
                   Size Guide
                 </button>
@@ -322,8 +322,8 @@ export const ProductDetailPage = () => {
                       onClick={() => setSelectedSize(size)}
                       className={`px-4 py-2 border text-xs font-semibold rounded-brand transition-all disabled:opacity-20 disabled:cursor-not-allowed ${
                         selectedSize === size
-                          ? 'bg-brand-charcoal text-white border-brand-charcoal'
-                          : 'bg-white text-brand-charcoal border-[#E5E1D8] hover:border-brand-gold'
+                          ? 'bg-brand-forest text-white border-brand-forest'
+                          : 'bg-white text-brand-forest border-[#E5E1D8] hover:border-brand-tan'
                       }`}
                     >
                       {size}
@@ -339,17 +339,17 @@ export const ProductDetailPage = () => {
                 <button
                   disabled={quantity <= 1 || isOutOfStock}
                   onClick={() => setQuantity((q) => q - 1)}
-                  className="p-2 text-brand-charcoal hover:text-brand-gold disabled:opacity-30"
+                  className="p-2 text-brand-forest hover:text-brand-tan disabled:opacity-30"
                 >
                   <IoRemove size={16} />
                 </button>
-                <span className="w-12 text-center text-sm font-bold text-brand-charcoal">
+                <span className="w-12 text-center text-sm font-bold text-brand-forest">
                   {isOutOfStock ? 0 : quantity}
                 </span>
                 <button
                   disabled={quantity >= currentStock || isOutOfStock}
                   onClick={() => setQuantity((q) => q + 1)}
-                  className="p-2 text-brand-charcoal hover:text-brand-gold disabled:opacity-30"
+                  className="p-2 text-brand-forest hover:text-brand-tan disabled:opacity-30"
                 >
                   <IoAdd size={16} />
                 </button>
@@ -407,7 +407,7 @@ export const ProductDetailPage = () => {
                   await toggleWishlist(product._id);
                   toast.success(isWishlisted ? 'Removed from wishlist' : 'Added to wishlist');
                 }}
-                className="px-4 border border-[#E5E1D8] hover:border-brand-gold hover:text-brand-gold rounded-brand text-brand-charcoal transition-all"
+                className="px-4 border border-[#E5E1D8] hover:border-brand-tan hover:text-brand-tan rounded-brand text-brand-forest transition-all"
               >
                 {isWishlisted ? <IoHeart className="text-red-500" size={20} /> : <IoHeartOutline size={20} />}
               </button>
@@ -418,22 +418,22 @@ export const ProductDetailPage = () => {
       </div>
 
       {/* 2. Reviews Section */}
-      <section className="mt-20 border-t border-brand-cream-darker pt-16">
-        <h2 className="text-2xl font-serif font-bold text-brand-charcoal mb-10">Customer Reviews</h2>
+      <section className="mt-20 border-t border-brand-sand-50-darker pt-16">
+        <h2 className="text-2xl font-serif font-bold text-brand-forest mb-10">Customer Reviews</h2>
         
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           
           {/* Submit review column */}
-          <div className="lg:col-span-5 bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft">
-            <h3 className="text-lg font-serif font-bold text-brand-charcoal mb-4">Write a Review</h3>
+          <div className="lg:col-span-5 bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft">
+            <h3 className="text-lg font-serif font-bold text-brand-forest mb-4">Write a Review</h3>
             {isAuthenticated ? (
               <form onSubmit={handleReviewSubmit} className="flex flex-col gap-4">
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-brand-charcoal/80 mb-2">Rating</label>
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-brand-forest/80 mb-2">Rating</label>
                   <StarRating rating={newRating} onChange={setNewRating} size={24} />
                 </div>
                 <div>
-                  <label htmlFor="review-comment" className="block text-xs font-semibold uppercase tracking-wider text-brand-charcoal/80 mb-2">Comment</label>
+                  <label htmlFor="review-comment" className="block text-xs font-semibold uppercase tracking-wider text-brand-forest/80 mb-2">Comment</label>
                   <textarea
                     id="review-comment"
                     rows="4"
@@ -441,7 +441,7 @@ export const ProductDetailPage = () => {
                     onChange={(e) => setNewComment(e.target.value)}
                     required
                     placeholder="Share your experience with the fabric texture, fit, or stitching quality..."
-                    className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-sm focus:border-brand-gold focus:ring-0"
+                    className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-sm focus:border-brand-tan focus:ring-0"
                   />
                 </div>
                 <Button type="submit" loading={submittingReview} className="w-full">
@@ -450,8 +450,8 @@ export const ProductDetailPage = () => {
               </form>
             ) : (
               <div className="text-center py-6">
-                <p className="text-xs text-brand-charcoal/60">You must be logged in to leave reviews.</p>
-                <Link to="/login" className="mt-4 inline-block text-xs font-bold uppercase tracking-wider text-brand-gold underline">Login Now</Link>
+                <p className="text-xs text-brand-forest/60">You must be logged in to leave reviews.</p>
+                <Link to="/login" className="mt-4 inline-block text-xs font-bold uppercase tracking-wider text-brand-tan underline">Login Now</Link>
               </div>
             )}
           </div>
@@ -460,10 +460,10 @@ export const ProductDetailPage = () => {
           <div className="lg:col-span-7 flex flex-col gap-6">
             {reviews.length > 0 ? (
               reviews.map((rev) => (
-                <div key={rev._id} className="border-b border-brand-cream-darker pb-6 flex flex-col gap-2">
+                <div key={rev._id} className="border-b border-brand-sand-50-darker pb-6 flex flex-col gap-2">
                   <div className="flex items-center justify-between">
                     <span className="font-bold text-sm">{rev.user?.name}</span>
-                    <span className="text-[10px] text-brand-charcoal/40 font-semibold">
+                    <span className="text-[10px] text-brand-forest/40 font-semibold">
                       {new Date(rev.createdAt).toLocaleDateString()}
                     </span>
                   </div>
@@ -475,11 +475,11 @@ export const ProductDetailPage = () => {
                       </span>
                     )}
                   </div>
-                  <p className="text-sm text-brand-charcoal/70 mt-1">{rev.comment}</p>
+                  <p className="text-sm text-brand-forest/70 mt-1">{rev.comment}</p>
                 </div>
               ))
             ) : (
-              <div className="text-center py-12 text-brand-charcoal/50 text-xs">
+              <div className="text-center py-12 text-brand-forest/50 text-xs">
                 No reviews yet for this product. Be the first to write one!
               </div>
             )}
@@ -491,7 +491,7 @@ export const ProductDetailPage = () => {
       {/* 3. Related Products */}
       {relatedProducts.length > 0 && (
         <section className="mt-24">
-          <h2 className="text-2xl font-serif font-bold text-brand-charcoal mb-10">You May Also Like</h2>
+          <h2 className="text-2xl font-serif font-bold text-brand-forest mb-10">You May Also Like</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {relatedProducts.map((p) => (
               <ProductCard key={p._id} product={p} />
@@ -508,19 +508,19 @@ export const ProductDetailPage = () => {
         maxWidth="max-w-lg"
       >
         <div className="font-sans text-xs">
-          <p className="mb-4 text-brand-charcoal/70 leading-relaxed">
+          <p className="mb-4 text-brand-forest/70 leading-relaxed">
             All sizes are in inches. Standard size parameters for stitched kurtas and shirts.
           </p>
           <table className="w-full text-left border-collapse">
             <thead>
-              <tr className="border-b border-brand-cream-darker text-[10px] uppercase font-bold text-brand-charcoal/60">
+              <tr className="border-b border-brand-sand-50-darker text-[10px] uppercase font-bold text-brand-forest/60">
                 <th className="py-2">Size</th>
                 <th className="py-2">Chest</th>
                 <th className="py-2">Length</th>
                 <th className="py-2">Shoulder</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-brand-cream-darker">
+            <tbody className="divide-y divide-brand-sand-50-darker">
               <tr>
                 <td className="py-2.5 font-bold">Small (S)</td>
                 <td className="py-2.5">19&quot;</td>
@@ -558,7 +558,7 @@ export const ProductDetailPage = () => {
         maxWidth="max-w-md"
       >
         <form onSubmit={handleNotifySubmit} className="flex flex-col gap-4 font-sans text-xs">
-          <p className="text-brand-charcoal/70 leading-relaxed">
+          <p className="text-brand-forest/70 leading-relaxed">
             Leave your email address and we&apos;ll automatically email you when the <strong>{product.name} ({selectedColor} / {selectedSize})</strong> variant is restocked.
           </p>
           <Input

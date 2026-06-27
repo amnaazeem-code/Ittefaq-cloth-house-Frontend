@@ -106,7 +106,7 @@ export const CheckoutPage = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 font-sans">
-      <h1 className="text-3xl font-serif font-bold text-brand-charcoal mb-10">Checkout Checkout</h1>
+      <h1 className="text-3xl font-serif font-bold text-brand-forest mb-10">Checkout Checkout</h1>
 
       <form onSubmit={handleSubmit(onSubmit)} className="grid grid-cols-1 lg:grid-cols-12 gap-10">
         
@@ -114,8 +114,8 @@ export const CheckoutPage = () => {
         <div className="lg:col-span-8 flex flex-col gap-8">
           
           {/* 1. Shipping Address Form */}
-          <div className="bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft text-left">
-            <h2 className="text-xl font-serif font-bold text-brand-charcoal mb-6">Shipping Information</h2>
+          <div className="bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft text-left">
+            <h2 className="text-xl font-serif font-bold text-brand-forest mb-6">Shipping Information</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <Input
@@ -169,13 +169,13 @@ export const CheckoutPage = () => {
           </div>
 
           {/* 2. Payment Method Selector */}
-          <div className="bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft text-left">
-            <h2 className="text-xl font-serif font-bold text-brand-charcoal mb-6">Payment Options</h2>
+          <div className="bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft text-left">
+            <h2 className="text-xl font-serif font-bold text-brand-forest mb-6">Payment Options</h2>
             
             <div className="flex flex-col gap-4">
               {/* Cash on Delivery (COD) */}
               <label className={`flex items-center gap-4 p-4 border rounded-brand cursor-pointer transition-all ${
-                paymentMethod === 'COD' ? 'border-brand-gold bg-brand-cream/30' : 'border-[#E5E1D8]'
+                paymentMethod === 'COD' ? 'border-brand-tan bg-brand-sand-50/30' : 'border-[#E5E1D8]'
               }`}>
                 <input
                   type="radio"
@@ -183,17 +183,17 @@ export const CheckoutPage = () => {
                   value="COD"
                   checked={paymentMethod === 'COD'}
                   onChange={(e) => setPaymentMethod(e.target.value)}
-                  className="accent-brand-gold"
+                  className="accent-brand-tan"
                 />
                 <div>
-                  <p className="font-bold text-xs uppercase tracking-wider text-brand-charcoal">Cash on Delivery (COD)</p>
-                  <p className="text-xs text-brand-charcoal/50">Pay in cash when order is delivered to your doorstep. Free Shipping above PKR 5000.</p>
+                  <p className="font-bold text-xs uppercase tracking-wider text-brand-forest">Cash on Delivery (COD)</p>
+                  <p className="text-xs text-brand-forest/50">Pay in cash when order is delivered to your doorstep. Free Shipping above PKR 5000.</p>
                 </div>
               </label>
 
               {/* Stripe Credit Card */}
               <label className={`flex items-center gap-4 p-4 border rounded-brand cursor-pointer transition-all ${
-                paymentMethod === 'Stripe' ? 'border-brand-gold bg-brand-cream/30' : 'border-[#E5E1D8]'
+                paymentMethod === 'Stripe' ? 'border-brand-tan bg-brand-sand-50/30' : 'border-[#E5E1D8]'
               }`}>
                 <input
                   type="radio"
@@ -201,17 +201,17 @@ export const CheckoutPage = () => {
                   value="Stripe"
                   checked={paymentMethod === 'Stripe'}
                   onChange={(e) => setPaymentMethod(e.target.value)}
-                  className="accent-brand-gold"
+                  className="accent-brand-tan"
                 />
                 <div>
-                  <p className="font-bold text-xs uppercase tracking-wider text-brand-charcoal">Stripe Credit / Debit Card</p>
-                  <p className="text-xs text-brand-charcoal/50">Secure payment via credit or debit card. Fast and secure checkout.</p>
+                  <p className="font-bold text-xs uppercase tracking-wider text-brand-forest">Stripe Credit / Debit Card</p>
+                  <p className="text-xs text-brand-forest/50">Secure payment via credit or debit card. Fast and secure checkout.</p>
                 </div>
               </label>
 
               {/* JazzCash / EasyPaisa Integration Note */}
               <label className={`flex items-center gap-4 p-4 border rounded-brand cursor-pointer transition-all ${
-                paymentMethod === 'JazzCash' ? 'border-brand-gold bg-brand-cream/30' : 'border-[#E5E1D8]'
+                paymentMethod === 'JazzCash' ? 'border-brand-tan bg-brand-sand-50/30' : 'border-[#E5E1D8]'
               }`}>
                 <input
                   type="radio"
@@ -219,11 +219,11 @@ export const CheckoutPage = () => {
                   value="JazzCash"
                   checked={paymentMethod === 'JazzCash'}
                   onChange={(e) => setPaymentMethod(e.target.value)}
-                  className="accent-brand-gold"
+                  className="accent-brand-tan"
                 />
                 <div>
-                  <p className="font-bold text-xs uppercase tracking-wider text-brand-charcoal">JazzCash / EasyPaisa Wallet (Stub Demo)</p>
-                  <p className="text-xs text-brand-charcoal/50">Simulated mobile wallet processing for Pakistan markets.</p>
+                  <p className="font-bold text-xs uppercase tracking-wider text-brand-forest">JazzCash / EasyPaisa Wallet (Stub Demo)</p>
+                  <p className="text-xs text-brand-forest/50">Simulated mobile wallet processing for Pakistan markets.</p>
                 </div>
               </label>
             </div>
@@ -233,45 +233,45 @@ export const CheckoutPage = () => {
 
         {/* Right Column: Checkout Summary Sidebar */}
         <div className="lg:col-span-4 flex flex-col gap-6">
-          <div className="bg-white border border-brand-cream-darker p-6 rounded-brand shadow-soft flex flex-col gap-4 text-left">
-            <h2 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal border-b border-brand-cream-darker pb-3">
+          <div className="bg-white border border-brand-sand-50-darker p-6 rounded-brand shadow-soft flex flex-col gap-4 text-left">
+            <h2 className="text-xs font-bold uppercase tracking-widest text-brand-forest border-b border-brand-sand-50-darker pb-3">
               Order Review
             </h2>
 
-            <div className="flex flex-col gap-3.5 border-b border-brand-cream-darker pb-4 max-h-60 overflow-y-auto">
+            <div className="flex flex-col gap-3.5 border-b border-brand-sand-50-darker pb-4 max-h-60 overflow-y-auto">
               {cartItems.map((item) => (
                 <div key={`${item.product}-${item.size}-${item.color}`} className="flex justify-between items-start text-xs gap-3">
                   <div className="flex-grow">
-                    <p className="font-bold text-brand-charcoal line-clamp-1">{item.name}</p>
-                    <p className="text-brand-charcoal/50 font-medium">{item.color} / {item.size} × {item.qty}</p>
+                    <p className="font-bold text-brand-forest line-clamp-1">{item.name}</p>
+                    <p className="text-brand-forest/50 font-medium">{item.color} / {item.size} × {item.qty}</p>
                   </div>
-                  <span className="font-bold text-brand-charcoal flex-shrink-0">{formatCurrency(item.price * item.qty)}</span>
+                  <span className="font-bold text-brand-forest flex-shrink-0">{formatCurrency(item.price * item.qty)}</span>
                 </div>
               ))}
             </div>
 
             <div className="flex justify-between text-xs">
-              <span className="text-brand-charcoal/65">Subtotal</span>
-              <span className="font-semibold text-brand-charcoal">{formatCurrency(subtotal)}</span>
+              <span className="text-brand-forest/65">Subtotal</span>
+              <span className="font-semibold text-brand-forest">{formatCurrency(subtotal)}</span>
             </div>
 
             <div className="flex justify-between text-xs">
-              <span className="text-brand-charcoal/65">Shipping Cost</span>
-              <span className="font-semibold text-brand-charcoal">
+              <span className="text-brand-forest/65">Shipping Cost</span>
+              <span className="font-semibold text-brand-forest">
                 {shippingCost === 0 ? 'Free Shipping' : formatCurrency(shippingCost)}
               </span>
             </div>
 
             {discount > 0 && (
-              <div className="flex justify-between text-xs text-brand-gold font-bold">
+              <div className="flex justify-between text-xs text-brand-tan font-bold">
                 <span>Discount</span>
                 <span>- {formatCurrency(discount)}</span>
               </div>
             )}
 
-            <div className="border-t border-brand-cream-darker pt-4 flex justify-between items-center">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-charcoal">Grand Total</span>
-              <span className="text-lg font-bold text-brand-charcoal">{formatCurrency(totalAmount)}</span>
+            <div className="border-t border-brand-sand-50-darker pt-4 flex justify-between items-center">
+              <span className="text-xs font-bold uppercase tracking-wider text-brand-forest">Grand Total</span>
+              <span className="text-lg font-bold text-brand-forest">{formatCurrency(totalAmount)}</span>
             </div>
 
             <Button

@@ -68,14 +68,14 @@ export const BannersPage = () => {
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 font-sans text-left">
       
       {/* Header */}
-      <div className="lg:col-span-12 border-b border-brand-cream-darker pb-6">
-        <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Homepage Banners CMS</h1>
-        <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">Manage hero carousel slide assets</p>
+      <div className="lg:col-span-12 border-b border-brand-sand-50-darker pb-6">
+        <h1 className="text-3xl font-serif font-bold text-brand-forest">Homepage Banners CMS</h1>
+        <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">Manage hero carousel slide assets</p>
       </div>
 
       {/* Left Column: Form to create */}
       <div className="lg:col-span-5 bg-white border border-[#E5E1D8] p-8 rounded-brand shadow-soft h-fit">
-        <h3 className="text-lg font-serif font-bold text-brand-charcoal mb-6">Create Hero Slide</h3>
+        <h3 className="text-lg font-serif font-bold text-brand-forest mb-6">Create Hero Slide</h3>
         
         <form onSubmit={handleSubmit} className="flex flex-col gap-4">
           <Input
@@ -120,7 +120,7 @@ export const BannersPage = () => {
 
       {/* Right Column: Display list */}
       <div className="lg:col-span-7 flex flex-col gap-6">
-        <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal">Active Carousel Slides</h3>
+        <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest">Active Carousel Slides</h3>
 
         {loading ? (
           <div className="text-sm font-semibold py-10 text-center">Loading banners asset...</div>
@@ -128,15 +128,15 @@ export const BannersPage = () => {
           <div className="flex flex-col gap-6">
             {banners.map((item) => (
               <div key={item._id} className="bg-white border border-[#E5E1D8] rounded-brand shadow-soft overflow-hidden">
-                <div className="aspect-[16/6] bg-brand-cream-darker relative">
+                <div className="aspect-[16/6] bg-brand-sand-50-darker relative">
                   <img src={item.image} alt={item.title} className="w-full h-full object-cover" />
-                  <div className="absolute inset-0 bg-brand-charcoal/20 flex flex-col justify-end p-6 text-white text-left">
+                  <div className="absolute inset-0 bg-brand-forest/20 flex flex-col justify-end p-6 text-white text-left">
                     <h4 className="text-lg font-serif font-bold">{item.title}</h4>
                     <p className="text-xs text-gray-200 mt-1">{item.subtitle}</p>
                   </div>
                 </div>
                 <div className="p-4 flex justify-between items-center text-xs">
-                  <span className="font-semibold text-brand-charcoal/50">Redirects to: <strong className="text-brand-charcoal">{item.link}</strong></span>
+                  <span className="font-semibold text-brand-forest/50">Redirects to: <strong className="text-brand-forest">{item.link}</strong></span>
                   <button
                     onClick={() => handleDelete(item._id)}
                     className="text-red-600 font-bold hover:underline"
@@ -148,7 +148,7 @@ export const BannersPage = () => {
             ))}
           </div>
         ) : (
-          <div className="text-center py-20 bg-white border border-brand-cream-darker rounded-brand text-xs text-brand-charcoal/50">No hero banners created. Falling back to static assets.</div>
+          <div className="text-center py-20 bg-white border border-brand-sand-50-darker rounded-brand text-xs text-brand-forest/50">No hero banners created. Falling back to static assets.</div>
         )}
       </div>
 

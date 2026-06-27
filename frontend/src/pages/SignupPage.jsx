@@ -33,10 +33,10 @@ export const SignupPage = () => {
 
   return (
     <div className="max-w-md mx-auto px-4 py-16 font-sans text-left">
-      <div className="bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft">
+      <div className="bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Sign Up</h1>
-          <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">
+          <h1 className="text-3xl font-serif font-bold text-brand-forest">Sign Up</h1>
+          <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">
             Register boutique account
           </p>
         </div>
@@ -86,9 +86,9 @@ export const SignupPage = () => {
           </Button>
         </form>
 
-        <div className="text-center mt-6 text-xs text-brand-charcoal/60">
+        <div className="text-center mt-6 text-xs text-brand-forest/60">
           Already have an account?{' '}
-          <Link to="/login" className="text-brand-gold font-bold underline hover:text-brand-charcoal transition-colors">
+          <Link to="/login" className="text-brand-tan font-bold underline hover:text-brand-forest transition-colors">
             Login Now
           </Link>
         </div>

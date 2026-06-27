@@ -46,10 +46,10 @@ export const ProductsListPage = () => {
     <div className="flex flex-col gap-8 font-sans">
       
       {/* Header with quick CTA */}
-      <div className="flex justify-between items-center border-b border-brand-cream-darker pb-6">
+      <div className="flex justify-between items-center border-b border-brand-sand-50-darker pb-6">
         <div>
-          <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Products Catalog</h1>
-          <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">Manage stitched & unstitched items</p>
+          <h1 className="text-3xl font-serif font-bold text-brand-forest">Products Catalog</h1>
+          <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">Manage stitched & unstitched items</p>
         </div>
         <Link to="/admin/products/new">
           <Button variant="gold" className="text-xs font-bold uppercase tracking-wider">
@@ -65,19 +65,19 @@ export const ProductsListPage = () => {
           placeholder="Filter by product name..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="w-full px-4 py-2 border border-[#E5E1D8] bg-white rounded-brand text-xs font-semibold focus:border-brand-gold focus:ring-0"
+          className="w-full px-4 py-2 border border-[#E5E1D8] bg-white rounded-brand text-xs font-semibold focus:border-brand-tan focus:ring-0"
         />
       </div>
 
       {/* Catalog Table */}
-      <div className="bg-white border border-brand-cream-darker rounded-brand shadow-soft overflow-hidden">
+      <div className="bg-white border border-brand-sand-50-darker rounded-brand shadow-soft overflow-hidden">
         {loading ? (
           <div className="py-12 text-center text-xs font-semibold">Loading product table...</div>
         ) : filteredProducts.length > 0 ? (
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left">
               <thead>
-                <tr className="bg-brand-cream/40 border-b border-brand-cream-darker text-[10px] uppercase font-bold text-brand-charcoal/60">
+                <tr className="bg-brand-sand-50/40 border-b border-brand-sand-50-darker text-[10px] uppercase font-bold text-brand-forest/60">
                   <th className="py-3 px-6">Image</th>
                   <th className="py-3 px-6">Product Name</th>
                   <th className="py-3 px-6">Category</th>
@@ -87,16 +87,16 @@ export const ProductsListPage = () => {
                   <th className="py-3 px-6">Actions</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-brand-cream-darker">
+              <tbody className="divide-y divide-brand-sand-50-darker">
                 {filteredProducts.map((p) => {
                   const stockSum = p.variants?.reduce((sum, v) => sum + v.stock, 0) || 0;
                   return (
-                    <tr key={p._id} className="hover:bg-brand-cream/20">
+                    <tr key={p._id} className="hover:bg-brand-sand-50/20">
                       <td className="py-3 px-6">
                         <img
                           src={p.images[0]}
                           alt={p.name}
-                          className="w-10 h-12 object-cover rounded bg-brand-cream-darker"
+                          className="w-10 h-12 object-cover rounded bg-brand-sand-50-darker"
                         />
                       </td>
                       <td className="py-3 px-6 font-semibold truncate max-w-xs">{p.name}</td>
@@ -104,12 +104,12 @@ export const ProductsListPage = () => {
                       <td className="py-3 px-6">{p.type || '-'}</td>
                       <td className="py-3 px-6 font-semibold">{formatCurrency(p.price)}</td>
                       <td className="py-3 px-6">
-                        <span className={`font-bold ${stockSum <= 5 ? 'text-red-600' : 'text-brand-charcoal'}`}>
+                        <span className={`font-bold ${stockSum <= 5 ? 'text-red-600' : 'text-brand-forest'}`}>
                           {stockSum} units
                         </span>
                       </td>
                       <td className="py-3 px-6 flex items-center gap-3 mt-1.5">
-                        <Link to={`/admin/products/edit/${p._id}`} className="text-brand-gold font-bold hover:underline">
+                        <Link to={`/admin/products/edit/${p._id}`} className="text-brand-tan font-bold hover:underline">
                           Edit
                         </Link>
                         <button
@@ -126,7 +126,7 @@ export const ProductsListPage = () => {
             </table>
           </div>
         ) : (
-          <div className="py-12 text-center text-xs text-brand-charcoal/50">No products found in this category.</div>
+          <div className="py-12 text-center text-xs text-brand-forest/50">No products found in this category.</div>
         )}
       </div>
 

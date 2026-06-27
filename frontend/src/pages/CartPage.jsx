@@ -51,11 +51,11 @@ export const CartPage = () => {
   if (cartItems.length === 0) {
     return (
       <div className="max-w-3xl mx-auto px-4 py-24 text-center font-sans">
-        <h2 className="text-2xl font-serif font-bold text-brand-charcoal mb-4">Your Shopping Cart is Empty</h2>
-        <p className="text-sm text-brand-charcoal/60 mb-8">Add items from our seasonal Lawn & Heritage collections to begin.</p>
+        <h2 className="text-2xl font-serif font-bold text-brand-forest mb-4">Your Shopping Cart is Empty</h2>
+        <p className="text-sm text-brand-forest/60 mb-8">Add items from our seasonal Lawn & Heritage collections to begin.</p>
         <Link
           to="/shop"
-          className="inline-block px-8 py-3.5 bg-brand-charcoal text-white text-xs font-bold uppercase tracking-widest rounded-brand hover:bg-brand-gold hover:text-brand-charcoal transition-all"
+          className="inline-block px-8 py-3.5 bg-brand-forest text-white text-xs font-bold uppercase tracking-widest rounded-brand hover:bg-brand-tan hover:text-brand-forest transition-all"
         >
           Explore Collections
         </Link>
@@ -65,7 +65,7 @@ export const CartPage = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 font-sans">
-      <h1 className="text-3xl font-serif font-bold text-brand-charcoal mb-10">Shopping Cart Bag</h1>
+      <h1 className="text-3xl font-serif font-bold text-brand-forest mb-10">Shopping Cart Bag</h1>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
         
@@ -74,10 +74,10 @@ export const CartPage = () => {
           {cartItems.map((item) => (
             <div
               key={`${item.product}-${item.size}-${item.color}`}
-              className="flex gap-4 sm:gap-6 border-b border-brand-cream-darker pb-6"
+              className="flex gap-4 sm:gap-6 border-b border-brand-sand-50-darker pb-6"
             >
               {/* Product Photo */}
-              <div className="w-20 sm:w-24 aspect-[3/4] bg-brand-cream-darker rounded-brand overflow-hidden flex-shrink-0">
+              <div className="w-20 sm:w-24 aspect-[3/4] bg-brand-sand-50-darker rounded-brand overflow-hidden flex-shrink-0">
                 <img
                   src={item.image}
                   alt={item.name}
@@ -88,13 +88,13 @@ export const CartPage = () => {
               {/* Line info details */}
               <div className="flex-1 flex flex-col sm:flex-row sm:justify-between sm:items-start gap-4">
                 <div className="flex flex-col gap-1 text-left">
-                  <h3 className="text-sm font-semibold tracking-wide text-brand-charcoal hover:text-brand-gold transition-colors">
+                  <h3 className="text-sm font-semibold tracking-wide text-brand-forest hover:text-brand-tan transition-colors">
                     <Link to={`/products/${item.product}`}>{item.name}</Link>
                   </h3>
-                  <p className="text-xs text-brand-charcoal/50 font-semibold uppercase tracking-wider">
+                  <p className="text-xs text-brand-forest/50 font-semibold uppercase tracking-wider">
                     Option: {item.color} / {item.size}
                   </p>
-                  <p className="text-xs text-brand-charcoal/40 mt-1">SKU: {item.sku || '-'}</p>
+                  <p className="text-xs text-brand-forest/40 mt-1">SKU: {item.sku || '-'}</p>
                 </div>
 
                 <div className="flex items-center sm:flex-col sm:items-end justify-between sm:justify-start gap-4">
@@ -102,16 +102,16 @@ export const CartPage = () => {
                   <div className="flex items-center border border-[#E5E1D8] rounded-brand bg-white px-1.5 py-0.5">
                     <button
                       onClick={() => updateQty(item.product, item.size, item.color, item.qty - 1)}
-                      className="p-1.5 text-brand-charcoal hover:text-brand-gold"
+                      className="p-1.5 text-brand-forest hover:text-brand-tan"
                     >
                       <IoRemove size={14} />
                     </button>
-                    <span className="w-8 text-center text-xs font-bold text-brand-charcoal">
+                    <span className="w-8 text-center text-xs font-bold text-brand-forest">
                       {item.qty}
                     </span>
                     <button
                       onClick={() => updateQty(item.product, item.size, item.color, item.qty + 1)}
-                      className="p-1.5 text-brand-charcoal hover:text-brand-gold"
+                      className="p-1.5 text-brand-forest hover:text-brand-tan"
                     >
                       <IoAdd size={14} />
                     </button>
@@ -119,12 +119,12 @@ export const CartPage = () => {
 
                   {/* Pricing & delete action */}
                   <div className="flex items-center gap-4">
-                    <span className="text-sm font-bold text-brand-charcoal">
+                    <span className="text-sm font-bold text-brand-forest">
                       {formatCurrency(item.price * item.qty)}
                     </span>
                     <button
                       onClick={() => remove(item.product, item.size, item.color)}
-                      className="text-brand-charcoal/40 hover:text-red-600 transition-colors p-1"
+                      className="text-brand-forest/40 hover:text-red-600 transition-colors p-1"
                     >
                       <IoTrashOutline size={16} />
                     </button>
@@ -140,15 +140,15 @@ export const CartPage = () => {
         <div className="lg:col-span-4 flex flex-col gap-6">
           
           {/* Coupon form */}
-          <div className="bg-white border border-brand-cream-darker p-6 rounded-brand shadow-soft">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal mb-4 flex items-center gap-1.5">
+          <div className="bg-white border border-brand-sand-50-darker p-6 rounded-brand shadow-soft">
+            <h4 className="text-xs font-bold uppercase tracking-widest text-brand-forest mb-4 flex items-center gap-1.5">
               <IoTicketOutline size={16} /> Promo Coupon Code
             </h4>
             
             {coupon ? (
-              <div className="flex items-center justify-between bg-brand-cream border border-brand-gold/20 px-4 py-3 rounded">
+              <div className="flex items-center justify-between bg-brand-sand-50 border border-brand-tan/20 px-4 py-3 rounded">
                 <div className="text-xs">
-                  <span className="font-bold text-brand-gold uppercase">{coupon.code}</span> applied!
+                  <span className="font-bold text-brand-tan uppercase">{coupon.code}</span> applied!
                 </div>
                 <button
                   onClick={removePromo}
@@ -164,7 +164,7 @@ export const CartPage = () => {
                   placeholder="CODE10"
                   value={promoCodeInput}
                   onChange={(e) => setPromoCodeInput(e.target.value)}
-                  className="flex-1 px-3 py-2 border border-[#E5E1D8] bg-brand-cream rounded-brand text-xs font-semibold uppercase tracking-wider focus:border-brand-gold focus:ring-0"
+                  className="flex-1 px-3 py-2 border border-[#E5E1D8] bg-brand-sand-50 rounded-brand text-xs font-semibold uppercase tracking-wider focus:border-brand-tan focus:ring-0"
                 />
                 <Button
                   type="submit"
@@ -179,33 +179,33 @@ export const CartPage = () => {
           </div>
 
           {/* Summary table */}
-          <div className="bg-white border border-brand-cream-darker p-6 rounded-brand shadow-soft flex flex-col gap-4">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal border-b border-brand-cream-darker pb-3">
+          <div className="bg-white border border-brand-sand-50-darker p-6 rounded-brand shadow-soft flex flex-col gap-4">
+            <h4 className="text-xs font-bold uppercase tracking-widest text-brand-forest border-b border-brand-sand-50-darker pb-3">
               Order Summary
             </h4>
 
             <div className="flex justify-between text-xs">
-              <span className="text-brand-charcoal/65">Subtotal</span>
-              <span className="font-semibold text-brand-charcoal">{formatCurrency(subtotal)}</span>
+              <span className="text-brand-forest/65">Subtotal</span>
+              <span className="font-semibold text-brand-forest">{formatCurrency(subtotal)}</span>
             </div>
 
             <div className="flex justify-between text-xs">
-              <span className="text-brand-charcoal/65">Shipping Cost</span>
-              <span className="font-semibold text-brand-charcoal">
+              <span className="text-brand-forest/65">Shipping Cost</span>
+              <span className="font-semibold text-brand-forest">
                 {shippingCost === 0 ? 'Free Shipping' : formatCurrency(shippingCost)}
               </span>
             </div>
 
             {discount > 0 && (
-              <div className="flex justify-between text-xs text-brand-gold font-bold">
+              <div className="flex justify-between text-xs text-brand-tan font-bold">
                 <span>Discount</span>
                 <span>- {formatCurrency(discount)}</span>
               </div>
             )}
 
-            <div className="border-t border-brand-cream-darker pt-4 flex justify-between items-center">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-charcoal">Grand Total</span>
-              <span className="text-lg font-bold text-brand-charcoal">{formatCurrency(totalAmount)}</span>
+            <div className="border-t border-brand-sand-50-darker pt-4 flex justify-between items-center">
+              <span className="text-xs font-bold uppercase tracking-wider text-brand-forest">Grand Total</span>
+              <span className="text-lg font-bold text-brand-forest">{formatCurrency(totalAmount)}</span>
             </div>
 
             <Button

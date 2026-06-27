@@ -135,13 +135,13 @@ export const ProductFormPage = () => {
   return (
     <div className="max-w-4xl flex flex-col gap-8 font-sans text-left">
       <div>
-        <h1 className="text-3xl font-serif font-bold text-brand-charcoal">
+        <h1 className="text-3xl font-serif font-bold text-brand-forest">
           {isEditMode ? 'Edit Product Details' : 'Add New Product'}
         </h1>
-        <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">Specify catalog and variant stock properties</p>
+        <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">Specify catalog and variant stock properties</p>
       </div>
 
-      <form onSubmit={handleSubmit} className="flex flex-col gap-6 bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft">
+      <form onSubmit={handleSubmit} className="flex flex-col gap-6 bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft">
         
         {/* Core fields */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -178,11 +178,11 @@ export const ProductFormPage = () => {
         {/* Dropdowns */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-brand-charcoal/80 uppercase tracking-wider mb-2">Category</label>
+            <label className="block text-xs font-semibold text-brand-forest/80 uppercase tracking-wider mb-2">Category</label>
             <select
               value={category}
               onChange={(e) => setCategory(e.target.value)}
-              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-brand-charcoal text-sm"
+              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-brand-forest text-sm"
             >
               <option value="Women">Women</option>
               <option value="Men">Men</option>
@@ -191,12 +191,12 @@ export const ProductFormPage = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-brand-charcoal/80 uppercase tracking-wider mb-2">Fabric Type</label>
+            <label className="block text-xs font-semibold text-brand-forest/80 uppercase tracking-wider mb-2">Fabric Type</label>
             <select
               value={type}
               disabled={category === 'Accessories'}
               onChange={(e) => setType(e.target.value)}
-              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-brand-charcoal text-sm disabled:opacity-30 disabled:cursor-not-allowed"
+              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-brand-forest text-sm disabled:opacity-30 disabled:cursor-not-allowed"
             >
               {category !== 'Men' && <option value="Stitched">Stitched</option>}
               <option value="Unstitched">Unstitched</option>
@@ -204,11 +204,11 @@ export const ProductFormPage = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-brand-charcoal/80 uppercase tracking-wider mb-2">Season</label>
+            <label className="block text-xs font-semibold text-brand-forest/80 uppercase tracking-wider mb-2">Season</label>
             <select
               value={season}
               onChange={(e) => setSeason(e.target.value)}
-              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-brand-charcoal text-sm"
+              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-brand-forest text-sm"
             >
               <option value="Summer">Summer Lawn</option>
               <option value="Winter">Winter Khaddar</option>
@@ -219,25 +219,25 @@ export const ProductFormPage = () => {
 
         {/* Description */}
         <div>
-          <label className="block text-xs font-semibold text-brand-charcoal/80 uppercase tracking-wider mb-2">Description</label>
+          <label className="block text-xs font-semibold text-brand-forest/80 uppercase tracking-wider mb-2">Description</label>
           <textarea
             rows="5"
             required
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             placeholder="Intricate block prints, embroidery patches details..."
-            className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-sm focus:border-brand-gold focus:ring-0"
+            className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-sm focus:border-brand-tan focus:ring-0"
           />
         </div>
 
         {/* Image URLs lists */}
         <div>
           <div className="flex justify-between items-center mb-3">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal">Product Photos (Image URLs)</h4>
+            <h4 className="text-xs font-bold uppercase tracking-widest text-brand-forest">Product Photos (Image URLs)</h4>
             <button
               type="button"
               onClick={handleAddImageRow}
-              className="text-xs text-brand-gold underline font-bold"
+              className="text-xs text-brand-tan underline font-bold"
             >
               + Add Image Row
             </button>
@@ -251,7 +251,7 @@ export const ProductFormPage = () => {
                   value={img}
                   onChange={(e) => handleImageChange(idx, e.target.value)}
                   placeholder="https://images.unsplash.com/photo-..."
-                  className="flex-1 px-4 py-2 border border-[#E5E1D8] rounded-brand text-xs focus:border-brand-gold focus:ring-0"
+                  className="flex-1 px-4 py-2 border border-[#E5E1D8] rounded-brand text-xs focus:border-brand-tan focus:ring-0"
                 />
                 <button
                   type="button"
@@ -266,13 +266,13 @@ export const ProductFormPage = () => {
         </div>
 
         {/* Variant list builder */}
-        <div className="border-t border-brand-cream-darker pt-6">
+        <div className="border-t border-brand-sand-50-darker pt-6">
           <div className="flex justify-between items-center mb-4">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal">Size & Color Stock Options</h4>
+            <h4 className="text-xs font-bold uppercase tracking-widest text-brand-forest">Size & Color Stock Options</h4>
             <button
               type="button"
               onClick={handleAddVariantRow}
-              className="text-xs text-brand-gold underline font-bold"
+              className="text-xs text-brand-tan underline font-bold"
             >
               + Add Size Option
             </button>
@@ -282,7 +282,7 @@ export const ProductFormPage = () => {
             {variants.map((v, idx) => (
               <div key={idx} className="grid grid-cols-2 md:grid-cols-5 gap-2.5 items-end">
                 <div>
-                  <label className="block text-[10px] text-brand-charcoal/50 uppercase font-bold mb-1">Size</label>
+                  <label className="block text-[10px] text-brand-forest/50 uppercase font-bold mb-1">Size</label>
                   <select
                     value={v.size}
                     onChange={(e) => handleVariantChange(idx, 'size', e.target.value)}
@@ -298,7 +298,7 @@ export const ProductFormPage = () => {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] text-brand-charcoal/50 uppercase font-bold mb-1">Color</label>
+                  <label className="block text-[10px] text-brand-forest/50 uppercase font-bold mb-1">Color</label>
                   <input
                     type="text"
                     required
@@ -310,7 +310,7 @@ export const ProductFormPage = () => {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] text-brand-charcoal/50 uppercase font-bold mb-1">Color Hex</label>
+                  <label className="block text-[10px] text-brand-forest/50 uppercase font-bold mb-1">Color Hex</label>
                   <input
                     type="text"
                     required
@@ -322,7 +322,7 @@ export const ProductFormPage = () => {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] text-brand-charcoal/50 uppercase font-bold mb-1">Stock Level</label>
+                  <label className="block text-[10px] text-brand-forest/50 uppercase font-bold mb-1">Stock Level</label>
                   <input
                     type="number"
                     required
@@ -335,7 +335,7 @@ export const ProductFormPage = () => {
 
                 <div className="flex gap-2 justify-between items-center">
                   <div className="flex-grow">
-                    <label className="block text-[10px] text-brand-charcoal/50 uppercase font-bold mb-1">SKU (Opt)</label>
+                    <label className="block text-[10px] text-brand-forest/50 uppercase font-bold mb-1">SKU (Opt)</label>
                     <input
                       type="text"
                       value={v.sku}

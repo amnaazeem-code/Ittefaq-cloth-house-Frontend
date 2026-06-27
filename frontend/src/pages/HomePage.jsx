@@ -83,10 +83,10 @@ export const HomePage = () => {
   };
 
   return (
-    <div className="bg-brand-cream overflow-hidden">
+    <div className="bg-brand-sand-50 overflow-hidden">
       
       {/* 1. Hero Carousel */}
-      <section className="relative h-[65vh] sm:h-[80vh] w-full bg-brand-cream-darker">
+      <section className="relative h-[65vh] sm:h-[80vh] w-full bg-brand-sand-50-darker">
         {banners.length > 0 && (
           <AnimatePresence mode="wait">
             <motion.div
@@ -109,7 +109,7 @@ export const HomePage = () => {
                     initial={{ y: 20, opacity: 0 }}
                     animate={{ y: 0, opacity: 0.8 }}
                     transition={{ delay: 0.2 }}
-                    className="text-xs uppercase tracking-[3px] font-bold text-brand-gold"
+                    className="text-xs uppercase tracking-[3px] font-bold text-brand-tan"
                   >
                     New Arrivals
                   </motion.span>
@@ -136,7 +136,7 @@ export const HomePage = () => {
                   >
                     <Link
                       to={banners[currentSlide].link}
-                      className="inline-block bg-brand-gold text-brand-charcoal text-xs font-bold uppercase tracking-widest px-8 py-3.5 rounded-brand hover:bg-white hover:text-brand-charcoal transition-all duration-300"
+                      className="inline-block bg-brand-tan text-brand-forest text-xs font-bold uppercase tracking-widest px-8 py-3.5 rounded-brand hover:bg-white hover:text-brand-forest transition-all duration-300"
                     >
                       {banners[currentSlide].buttonText || 'Discover Now'}
                     </Link>
@@ -168,12 +168,12 @@ export const HomePage = () => {
 
       {/* 2. Brand Story Strip */}
       <section className="max-w-5xl mx-auto px-4 py-20 text-center flex flex-col items-center gap-6">
-        <span className="text-[10px] uppercase font-bold tracking-[3px] text-brand-gold">Our Philosophy</span>
-        <h2 className="text-2xl sm:text-4xl font-serif text-brand-charcoal leading-snug max-w-3xl">
+        <span className="text-[10px] uppercase font-bold tracking-[3px] text-brand-tan">Our Philosophy</span>
+        <h2 className="text-2xl sm:text-4xl font-serif text-brand-forest leading-snug max-w-3xl">
           Crafting fabrics that capture the heritage of loom weaves with modern, boutique elegance.
         </h2>
-        <div className="w-16 h-[2px] bg-brand-gold my-2" />
-        <p className="text-sm text-brand-charcoal/60 max-w-xl leading-relaxed font-sans">
+        <div className="w-16 h-[2px] bg-brand-tan my-2" />
+        <p className="text-sm text-brand-forest/60 max-w-xl leading-relaxed font-sans">
           At Ittefaq Clothing House, we prioritize premium thread counts, intricate block print inspirations, and breezy lawns to ensure comfort matches statement styling.
         </p>
       </section>
@@ -187,10 +187,10 @@ export const HomePage = () => {
               className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
               style={{ backgroundImage: `url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&auto=format&fit=crop&q=80')` }}
             />
-            <div className="absolute inset-0 bg-brand-charcoal/20 transition-opacity duration-300 group-hover:opacity-40" />
+            <div className="absolute inset-0 bg-brand-forest/20 transition-opacity duration-300 group-hover:opacity-40" />
             <div className="absolute bottom-8 left-8 text-white z-10">
               <h3 className="text-2xl font-serif font-bold tracking-wide">Women</h3>
-              <p className="text-xs uppercase tracking-widest text-brand-gold mt-1">Stitched & Unstitched</p>
+              <p className="text-xs uppercase tracking-widest text-brand-tan mt-1">Stitched & Unstitched</p>
             </div>
           </Link>
 
@@ -200,10 +200,10 @@ export const HomePage = () => {
               className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
               style={{ backgroundImage: `url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600&auto=format&fit=crop&q=80')` }}
             />
-            <div className="absolute inset-0 bg-brand-charcoal/20 transition-opacity duration-300 group-hover:opacity-40" />
+            <div className="absolute inset-0 bg-brand-forest/20 transition-opacity duration-300 group-hover:opacity-40" />
             <div className="absolute bottom-8 left-8 text-white z-10">
               <h3 className="text-2xl font-serif font-bold tracking-wide">Men</h3>
-              <p className="text-xs uppercase tracking-widest text-brand-gold mt-1">Unstitched Fabrics Only</p>
+              <p className="text-xs uppercase tracking-widest text-brand-tan mt-1">Unstitched Fabrics Only</p>
             </div>
           </Link>
 
@@ -213,10 +213,10 @@ export const HomePage = () => {
               className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
               style={{ backgroundImage: `url('https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&auto=format&fit=crop&q=80')` }}
             />
-            <div className="absolute inset-0 bg-brand-charcoal/20 transition-opacity duration-300 group-hover:opacity-40" />
+            <div className="absolute inset-0 bg-brand-forest/20 transition-opacity duration-300 group-hover:opacity-40" />
             <div className="absolute bottom-8 left-8 text-white z-10">
               <h3 className="text-2xl font-serif font-bold tracking-wide">Accessories</h3>
-              <p className="text-xs uppercase tracking-widest text-brand-gold mt-1">Bags, Scarves & More</p>
+              <p className="text-xs uppercase tracking-widest text-brand-tan mt-1">Bags, Scarves & More</p>
             </div>
           </Link>
         </div>
@@ -226,12 +226,12 @@ export const HomePage = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="flex items-end justify-between mb-12">
           <div>
-            <span className="text-[10px] uppercase font-bold tracking-[3px] text-brand-gold">Seasonal Edit</span>
-            <h2 className="text-2xl sm:text-3xl font-serif text-brand-charcoal mt-1">New Arrivals</h2>
+            <span className="text-[10px] uppercase font-bold tracking-[3px] text-brand-tan">Seasonal Edit</span>
+            <h2 className="text-2xl sm:text-3xl font-serif text-brand-forest mt-1">New Arrivals</h2>
           </div>
           <Link
             to="/shop"
-            className="text-xs font-bold uppercase tracking-wider hover:text-brand-gold transition-colors border-b-2 border-brand-charcoal pb-1 hover:border-brand-gold"
+            className="text-xs font-bold uppercase tracking-wider hover:text-brand-tan transition-colors border-b-2 border-brand-forest pb-1 hover:border-brand-tan"
           >
             Shop All
           </Link>
@@ -245,7 +245,7 @@ export const HomePage = () => {
               <ProductCard key={product._id} product={product} />
             ))
           ) : (
-            <div className="col-span-full text-center py-10 text-brand-charcoal/50">
+            <div className="col-span-full text-center py-10 text-brand-forest/50">
               No new products available currently.
             </div>
           )}
@@ -256,8 +256,8 @@ export const HomePage = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
         <div className="flex items-end justify-between mb-12">
           <div>
-            <span className="text-[10px] uppercase font-bold tracking-[3px] text-brand-gold">Boutique Choice</span>
-            <h2 className="text-2xl sm:text-3xl font-serif text-brand-charcoal mt-1">Featured Products</h2>
+            <span className="text-[10px] uppercase font-bold tracking-[3px] text-brand-tan">Boutique Choice</span>
+            <h2 className="text-2xl sm:text-3xl font-serif text-brand-forest mt-1">Featured Products</h2>
           </div>
         </div>
 
@@ -269,7 +269,7 @@ export const HomePage = () => {
               <ProductCard key={product._id} product={product} />
             ))
           ) : (
-            <div className="col-span-full text-center py-10 text-brand-charcoal/50">
+            <div className="col-span-full text-center py-10 text-brand-forest/50">
               No featured products available currently.
             </div>
           )}

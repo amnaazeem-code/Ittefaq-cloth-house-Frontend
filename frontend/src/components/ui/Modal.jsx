@@ -31,7 +31,7 @@ export const Modal = ({
             animate={{ opacity: 0.4 }}
             exit={{ opacity: 0 }}
             onClick={onClose}
-            className="fixed inset-0 bg-brand-charcoal"
+            className="fixed inset-0 bg-brand-forest"
           />
 
           {/* Modal Container */}
@@ -43,13 +43,13 @@ export const Modal = ({
             className={`relative w-full ${maxWidth} bg-white rounded-brand shadow-premium overflow-hidden z-10`}
           >
             {/* Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-brand-cream-darker">
-              <h3 className="text-base font-bold uppercase tracking-wider text-brand-charcoal font-sans">
+            <div className="flex items-center justify-between px-6 py-4 border-b border-brand-sand-50-darker">
+              <h3 className="text-base font-bold uppercase tracking-wider text-brand-forest font-sans">
                 {title}
               </h3>
               <button
                 onClick={onClose}
-                className="text-brand-charcoal/60 hover:text-brand-charcoal transition-colors p-1"
+                className="text-brand-forest/60 hover:text-brand-forest transition-colors p-1"
               >
                 <IoCloseOutline size={22} />
               </button>

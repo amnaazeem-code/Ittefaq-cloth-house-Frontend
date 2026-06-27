@@ -33,10 +33,10 @@ export const ResetPasswordPage = () => {
 
   return (
     <div className="max-w-md mx-auto px-4 py-20 font-sans text-left">
-      <div className="bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft">
+      <div className="bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft">
         <div className="text-center mb-8">
-          <h1 className="text-2xl font-serif font-bold text-brand-charcoal">Set New Password</h1>
-          <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">
+          <h1 className="text-2xl font-serif font-bold text-brand-forest">Set New Password</h1>
+          <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">
             Choose a secure password
           </p>
         </div>
@@ -63,9 +63,9 @@ export const ResetPasswordPage = () => {
           </Button>
         </form>
 
-        <div className="text-center mt-6 text-xs text-brand-charcoal/60">
+        <div className="text-center mt-6 text-xs text-brand-forest/60">
           Return to{' '}
-          <Link to="/login" className="text-brand-gold font-bold underline">
+          <Link to="/login" className="text-brand-tan font-bold underline">
             Login
           </Link>
         </div>

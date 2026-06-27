@@ -24,66 +24,66 @@ export const ContactPage = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 font-sans text-left">
-      <h1 className="text-3xl font-serif font-bold text-brand-charcoal mb-10">Contact Us</h1>
+      <h1 className="text-3xl font-serif font-bold text-brand-forest mb-10">Contact Us</h1>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
         
         {/* Left Column: Coordinates */}
         <div className="lg:col-span-5 flex flex-col gap-8">
           <div className="flex flex-col gap-2">
-            <span className="text-[10px] uppercase font-bold tracking-[2px] text-brand-gold">Reach Out</span>
-            <h2 className="text-2xl font-serif font-bold text-brand-charcoal">Get in Touch with Our Team</h2>
-            <p className="text-xs text-brand-charcoal/60 leading-relaxed mt-2">
+            <span className="text-[10px] uppercase font-bold tracking-[2px] text-brand-tan">Reach Out</span>
+            <h2 className="text-2xl font-serif font-bold text-brand-forest">Get in Touch with Our Team</h2>
+            <p className="text-xs text-brand-forest/60 leading-relaxed mt-2">
               For order inquiries, custom measurements, bulk orders, or franchise requests, reach out via the coordinates below.
             </p>
           </div>
 
-          <div className="flex flex-col gap-6 text-sm text-brand-charcoal/80">
+          <div className="flex flex-col gap-6 text-sm text-brand-forest/80">
             <div className="flex items-center gap-4">
-              <div className="p-3 rounded-full bg-brand-cream-darker text-brand-gold">
+              <div className="p-3 rounded-full bg-brand-sand-50-darker text-brand-tan">
                 <IoLocationOutline size={20} />
               </div>
               <div>
-                <p className="font-bold text-xs uppercase tracking-wider text-brand-charcoal">Flagship Store</p>
-                <p className="text-xs text-brand-charcoal/70">Main Boulevard, Gulberg III, Lahore, Pakistan</p>
+                <p className="font-bold text-xs uppercase tracking-wider text-brand-forest">Flagship Store</p>
+                <p className="text-xs text-brand-forest/70">Main Boulevard, Gulberg III, Lahore, Pakistan</p>
               </div>
             </div>
 
             <div className="flex items-center gap-4">
-              <div className="p-3 rounded-full bg-brand-cream-darker text-brand-gold">
+              <div className="p-3 rounded-full bg-brand-sand-50-darker text-brand-tan">
                 <IoCallOutline size={20} />
               </div>
               <div>
-                <p className="font-bold text-xs uppercase tracking-wider text-brand-charcoal">Call Us</p>
-                <p className="text-xs text-brand-charcoal/70">+92 (42) 111-488-333</p>
+                <p className="font-bold text-xs uppercase tracking-wider text-brand-forest">Call Us</p>
+                <p className="text-xs text-brand-forest/70">+92 (42) 111-488-333</p>
               </div>
             </div>
 
             <div className="flex items-center gap-4">
-              <div className="p-3 rounded-full bg-brand-cream-darker text-brand-gold">
+              <div className="p-3 rounded-full bg-brand-sand-50-darker text-brand-tan">
                 <IoMailOutline size={20} />
               </div>
               <div>
-                <p className="font-bold text-xs uppercase tracking-wider text-brand-charcoal">Email Support</p>
-                <p className="text-xs text-brand-charcoal/70">support@ittefaqclothing.com</p>
+                <p className="font-bold text-xs uppercase tracking-wider text-brand-forest">Email Support</p>
+                <p className="text-xs text-brand-forest/70">support@ittefaqclothing.com</p>
               </div>
             </div>
           </div>
 
           {/* Social Platforms */}
-          <div className="flex flex-col gap-3 border-t border-brand-cream-darker pt-6">
-            <p className="text-xs font-bold uppercase tracking-wider text-brand-charcoal/60">Follow Our Journey</p>
-            <div className="flex items-center gap-4 text-brand-charcoal">
-              <a href="#" className="hover:text-brand-gold transition-colors"><IoLogoFacebook size={20} /></a>
-              <a href="#" className="hover:text-brand-gold transition-colors"><IoLogoInstagram size={20} /></a>
-              <a href="#" className="hover:text-brand-gold transition-colors"><IoLogoYoutube size={20} /></a>
+          <div className="flex flex-col gap-3 border-t border-brand-sand-50-darker pt-6">
+            <p className="text-xs font-bold uppercase tracking-wider text-brand-forest/60">Follow Our Journey</p>
+            <div className="flex items-center gap-4 text-brand-forest">
+              <a href="#" className="hover:text-brand-tan transition-colors"><IoLogoFacebook size={20} /></a>
+              <a href="#" className="hover:text-brand-tan transition-colors"><IoLogoInstagram size={20} /></a>
+              <a href="#" className="hover:text-brand-tan transition-colors"><IoLogoYoutube size={20} /></a>
             </div>
           </div>
         </div>
 
         {/* Right Column: Contact Form */}
-        <div className="lg:col-span-7 bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft">
-          <h3 className="text-lg font-serif font-bold text-brand-charcoal mb-6">Send Us a Message</h3>
+        <div className="lg:col-span-7 bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft">
+          <h3 className="text-lg font-serif font-bold text-brand-forest mb-6">Send Us a Message</h3>
           
           <form onSubmit={handleSubmit} className="flex flex-col gap-4">
             <Input
@@ -102,7 +102,7 @@ export const ContactPage = () => {
               placeholder="example@domain.com"
             />
             <div>
-              <label htmlFor="contact-message" className="block text-xs font-semibold uppercase tracking-wider text-brand-charcoal/80 mb-2">Message</label>
+              <label htmlFor="contact-message" className="block text-xs font-semibold uppercase tracking-wider text-brand-forest/80 mb-2">Message</label>
               <textarea
                 id="contact-message"
                 rows="6"
@@ -110,7 +110,7 @@ export const ContactPage = () => {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder="How can we help you today?"
-                className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-sm focus:border-brand-gold focus:ring-0"
+                className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-sm focus:border-brand-tan focus:ring-0"
               />
             </div>
             <Button type="submit" loading={loading} className="w-full mt-2">

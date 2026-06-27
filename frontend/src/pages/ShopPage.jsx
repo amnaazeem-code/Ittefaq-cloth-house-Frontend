@@ -133,13 +133,13 @@ export const ShopPage = () => {
       <Breadcrumb items={breadcrumbItems} />
 
       {/* Title Header */}
-      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end border-b border-brand-cream-darker pb-6 mb-8 gap-4">
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end border-b border-brand-sand-50-darker pb-6 mb-8 gap-4">
         <div>
-          <h1 className="text-3xl font-serif font-bold text-brand-charcoal">
+          <h1 className="text-3xl font-serif font-bold text-brand-forest">
             {categoryFilter ? `${categoryFilter} Collection` : 'Shop All Products'}
           </h1>
           {searchFilter && (
-            <p className="text-xs text-brand-charcoal/60 mt-1">
+            <p className="text-xs text-brand-forest/60 mt-1">
               Search results for: &quot;{searchFilter}&quot; ({totalCount} items found)
             </p>
           )}
@@ -147,11 +147,11 @@ export const ShopPage = () => {
 
         {/* Sort select options */}
         <div className="flex items-center gap-2">
-          <label className="text-[10px] font-bold uppercase tracking-wider text-brand-charcoal/50">Sort By:</label>
+          <label className="text-[10px] font-bold uppercase tracking-wider text-brand-forest/50">Sort By:</label>
           <select
             value={sortOption}
             onChange={(e) => handleSortChange(e.target.value)}
-            className="text-xs font-semibold px-3 py-2 bg-white border border-[#E5E1D8] rounded-brand focus:border-brand-gold focus:ring-0"
+            className="text-xs font-semibold px-3 py-2 bg-white border border-[#E5E1D8] rounded-brand focus:border-brand-tan focus:ring-0"
           >
             <option value="-createdAt">Newest Arrivals</option>
             <option value="price">Price: Low to High</option>
@@ -168,29 +168,29 @@ export const ShopPage = () => {
           
           {/* Category Filter */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal mb-4">Categories</h3>
+            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest mb-4">Categories</h3>
             <div className="flex flex-col gap-2.5 text-sm">
               <button
                 onClick={() => handleCategoryChange('')}
-                className={`text-left ${!categoryFilter ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                className={`text-left ${!categoryFilter ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
               >
                 All Products
               </button>
               <button
                 onClick={() => handleCategoryChange('Women')}
-                className={`text-left ${categoryFilter === 'Women' ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                className={`text-left ${categoryFilter === 'Women' ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
               >
                 Women
               </button>
               <button
                 onClick={() => handleCategoryChange('Men')}
-                className={`text-left ${categoryFilter === 'Men' ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                className={`text-left ${categoryFilter === 'Men' ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
               >
                 Men
               </button>
               <button
                 onClick={() => handleCategoryChange('Accessories')}
-                className={`text-left ${categoryFilter === 'Accessories' ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                className={`text-left ${categoryFilter === 'Accessories' ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
               >
                 Accessories
               </button>
@@ -200,25 +200,25 @@ export const ShopPage = () => {
           {/* Type Filter (Conditional based on Category enum requirements) */}
           {categoryFilter !== 'Accessories' && (
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal mb-4">Fabric Type</h3>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest mb-4">Fabric Type</h3>
               <div className="flex flex-col gap-2.5 text-sm">
                 <button
                   onClick={() => handleTypeChange('')}
-                  className={`text-left ${!typeFilter ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                  className={`text-left ${!typeFilter ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
                 >
                   All Types
                 </button>
                 {categoryFilter !== 'Men' && (
                   <button
                     onClick={() => handleTypeChange('Stitched')}
-                    className={`text-left ${typeFilter === 'Stitched' ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                    className={`text-left ${typeFilter === 'Stitched' ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
                   >
                     Stitched
                   </button>
                 )}
                 <button
                   onClick={() => handleTypeChange('Unstitched')}
-                  className={`text-left ${typeFilter === 'Unstitched' ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                  className={`text-left ${typeFilter === 'Unstitched' ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
                 >
                   Unstitched
                 </button>
@@ -228,23 +228,23 @@ export const ShopPage = () => {
 
           {/* Season Filter */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal mb-4">Season</h3>
+            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest mb-4">Season</h3>
             <div className="flex flex-col gap-2.5 text-sm">
               <button
                 onClick={() => handleSeasonChange('')}
-                className={`text-left ${!seasonFilter ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                className={`text-left ${!seasonFilter ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
               >
                 All Seasons
               </button>
               <button
                 onClick={() => handleSeasonChange('Summer')}
-                className={`text-left ${seasonFilter === 'Summer' ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                className={`text-left ${seasonFilter === 'Summer' ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
               >
                 Summer Lawn
               </button>
               <button
                 onClick={() => handleSeasonChange('Winter')}
-                className={`text-left ${seasonFilter === 'Winter' ? 'text-brand-gold font-bold' : 'text-brand-charcoal/80 hover:text-brand-gold'}`}
+                className={`text-left ${seasonFilter === 'Winter' ? 'text-brand-tan font-bold' : 'text-brand-forest/80 hover:text-brand-tan'}`}
               >
                 Winter Khaddar & Linen
               </button>
@@ -254,8 +254,8 @@ export const ShopPage = () => {
           {/* Price Range Filter */}
           <div>
             <div className="flex justify-between items-center mb-4">
-              <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal">Max Price</h3>
-              <span className="text-xs font-bold text-brand-gold">PKR {priceRange.toLocaleString()}</span>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest">Max Price</h3>
+              <span className="text-xs font-bold text-brand-tan">PKR {priceRange.toLocaleString()}</span>
             </div>
             <input
               type="range"
@@ -267,13 +267,13 @@ export const ShopPage = () => {
                 setCurrentPage(1);
                 setPriceRange(parseInt(e.target.value));
               }}
-              className="w-full accent-brand-gold"
+              className="w-full accent-brand-tan"
             />
           </div>
 
           {/* Size Filter */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal mb-4">Sizes</h3>
+            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest mb-4">Sizes</h3>
             <div className="flex flex-wrap gap-2">
               {sizes.map((s) => (
                 <button
@@ -284,8 +284,8 @@ export const ShopPage = () => {
                   }}
                   className={`px-3 py-1.5 border text-xs font-semibold rounded-brand transition-all ${
                     selectedSize === s
-                      ? 'bg-brand-charcoal text-white border-brand-charcoal'
-                      : 'bg-white text-brand-charcoal border-[#E5E1D8] hover:border-brand-gold'
+                      ? 'bg-brand-forest text-white border-brand-forest'
+                      : 'bg-white text-brand-forest border-[#E5E1D8] hover:border-brand-tan'
                   }`}
                 >
                   {s}
@@ -296,7 +296,7 @@ export const ShopPage = () => {
 
           {/* Color Filter */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal mb-4">Colors</h3>
+            <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest mb-4">Colors</h3>
             <div className="flex flex-wrap gap-2">
               {colors.map((c) => (
                 <button
@@ -307,8 +307,8 @@ export const ShopPage = () => {
                   }}
                   className={`px-3 py-1.5 border text-xs font-semibold rounded-brand transition-all ${
                     selectedColor === c
-                      ? 'bg-brand-gold text-brand-charcoal border-brand-gold'
-                      : 'bg-white text-brand-charcoal border-[#E5E1D8] hover:border-brand-gold'
+                      ? 'bg-brand-tan text-brand-forest border-brand-tan'
+                      : 'bg-white text-brand-forest border-[#E5E1D8] hover:border-brand-tan'
                   }`}
                 >
                   {c}
@@ -320,7 +320,7 @@ export const ShopPage = () => {
           {/* Clear Filters CTA */}
           <button
             onClick={resetAllFilters}
-            className="w-full py-2.5 text-center text-xs font-bold uppercase tracking-widest border border-brand-charcoal text-brand-charcoal hover:bg-brand-charcoal hover:text-white rounded-brand transition-all duration-300"
+            className="w-full py-2.5 text-center text-xs font-bold uppercase tracking-widest border border-brand-forest text-brand-forest hover:bg-brand-forest hover:text-white rounded-brand transition-all duration-300"
           >
             Clear Filters
           </button>
@@ -346,11 +346,11 @@ export const ShopPage = () => {
 
               {/* Simple Pagination */}
               {totalPages > 1 && (
-                <div className="flex justify-center items-center gap-4 mt-12 border-t border-brand-cream-darker pt-8">
+                <div className="flex justify-center items-center gap-4 mt-12 border-t border-brand-sand-50-darker pt-8">
                   <button
                     disabled={currentPage === 1}
                     onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                    className="px-4 py-2 border border-[#E5E1D8] hover:border-brand-gold hover:text-brand-gold rounded-brand text-xs font-bold disabled:opacity-30 disabled:cursor-not-allowed"
+                    className="px-4 py-2 border border-[#E5E1D8] hover:border-brand-tan hover:text-brand-tan rounded-brand text-xs font-bold disabled:opacity-30 disabled:cursor-not-allowed"
                   >
                     Previous
                   </button>
@@ -360,7 +360,7 @@ export const ShopPage = () => {
                   <button
                     disabled={currentPage === totalPages}
                     onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                    className="px-4 py-2 border border-[#E5E1D8] hover:border-brand-gold hover:text-brand-gold rounded-brand text-xs font-bold disabled:opacity-30 disabled:cursor-not-allowed"
+                    className="px-4 py-2 border border-[#E5E1D8] hover:border-brand-tan hover:text-brand-tan rounded-brand text-xs font-bold disabled:opacity-30 disabled:cursor-not-allowed"
                   >
                     Next
                   </button>
@@ -368,12 +368,12 @@ export const ShopPage = () => {
               )}
             </>
           ) : (
-            <div className="text-center py-20 bg-white rounded-brand border border-brand-cream-darker">
-              <h3 className="font-serif text-lg font-bold text-brand-charcoal">No Products Found</h3>
-              <p className="text-xs text-brand-charcoal/60 mt-2">Try relaxing your filters or typing another search query.</p>
+            <div className="text-center py-20 bg-white rounded-brand border border-brand-sand-50-darker">
+              <h3 className="font-serif text-lg font-bold text-brand-forest">No Products Found</h3>
+              <p className="text-xs text-brand-forest/60 mt-2">Try relaxing your filters or typing another search query.</p>
               <button
                 onClick={resetAllFilters}
-                className="mt-6 inline-block px-6 py-2.5 bg-brand-charcoal text-white text-xs font-bold uppercase tracking-wider rounded-brand hover:bg-brand-gold hover:text-brand-charcoal transition-all"
+                className="mt-6 inline-block px-6 py-2.5 bg-brand-forest text-white text-xs font-bold uppercase tracking-wider rounded-brand hover:bg-brand-tan hover:text-brand-forest transition-all"
               >
                 Show All Products
               </button>

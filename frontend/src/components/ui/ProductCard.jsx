@@ -41,18 +41,18 @@ export const ProductCard = ({ product }) => {
 
   return (
     <Link to={`/products/${product.slug}`} className="group block relative">
-      <div className="relative aspect-[3/4] w-full bg-brand-cream-darker overflow-hidden rounded-brand mb-4">
+      <div className="relative aspect-[3/4] w-full bg-brand-sand-50-darker overflow-hidden rounded-brand mb-4">
         {/* Discount Badge */}
         {hasDiscount && !isOutOfStock && (
-          <span className="absolute top-3 left-3 z-10 bg-brand-gold text-brand-charcoal text-[10px] font-bold tracking-wider uppercase px-2 py-1 rounded">
+          <span className="absolute top-3 left-3 z-10 bg-brand-tan text-brand-forest text-[10px] font-bold tracking-wider uppercase px-2 py-1 rounded">
             -{discountPercent}%
           </span>
         )}
 
         {/* Out of Stock Overlay */}
         {isOutOfStock && (
-          <div className="absolute inset-0 bg-brand-charcoal/40 z-10 flex items-center justify-center">
-            <span className="bg-white text-brand-charcoal text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded">
+          <div className="absolute inset-0 bg-brand-forest/40 z-10 flex items-center justify-center">
+            <span className="bg-white text-brand-forest text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded">
               Out of Stock
             </span>
           </div>
@@ -61,7 +61,7 @@ export const ProductCard = ({ product }) => {
         {/* Favorite Heart Button */}
         <button
           onClick={handleWishlistClick}
-          className="absolute top-3 right-3 z-10 p-2 rounded-full bg-white/80 hover:bg-white text-brand-charcoal shadow-soft transition-all duration-300 hover:scale-105"
+          className="absolute top-3 right-3 z-10 p-2 rounded-full bg-white/80 hover:bg-white text-brand-forest shadow-soft transition-all duration-300 hover:scale-105"
         >
           {isWishlisted ? (
             <IoHeart className="text-red-500" size={18} />
@@ -87,10 +87,10 @@ export const ProductCard = ({ product }) => {
 
       {/* Info Strip */}
       <div className="flex flex-col gap-1">
-        <span className="text-[10px] font-semibold text-brand-charcoal/50 uppercase tracking-widest">
+        <span className="text-[10px] font-semibold text-brand-forest/50 uppercase tracking-widest">
           {product.category} {product.type ? `· ${product.type}` : ''}
         </span>
-        <h3 className="font-sans text-sm font-semibold tracking-wide text-brand-charcoal group-hover:text-brand-gold transition-colors line-clamp-1">
+        <h3 className="font-sans text-sm font-semibold tracking-wide text-brand-forest group-hover:text-brand-tan transition-colors line-clamp-1">
           {product.name}
         </h3>
         
@@ -98,15 +98,15 @@ export const ProductCard = ({ product }) => {
         <div className="flex items-center gap-2 mt-1">
           {hasDiscount ? (
             <>
-              <span className="font-sans text-sm font-bold text-brand-gold">
+              <span className="font-sans text-sm font-bold text-brand-tan">
                 {formatCurrency(product.discountPrice)}
               </span>
-              <span className="font-sans text-xs text-brand-charcoal/45 line-through">
+              <span className="font-sans text-xs text-brand-forest/45 line-through">
                 {formatCurrency(product.price)}
               </span>
             </>
           ) : (
-            <span className="font-sans text-sm font-bold text-brand-charcoal">
+            <span className="font-sans text-sm font-bold text-brand-forest">
               {formatCurrency(product.price)}
             </span>
           )}

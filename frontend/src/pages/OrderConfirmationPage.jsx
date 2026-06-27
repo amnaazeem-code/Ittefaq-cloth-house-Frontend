@@ -20,73 +20,73 @@ export const OrderConfirmationPage = () => {
       
       {/* Visual Header */}
       <div className="flex flex-col items-center gap-4 mb-8">
-        <IoTimeOutline className="text-brand-gold animate-pulse" size={60} />
-        <h1 className="text-3xl font-serif font-bold text-brand-charcoal">
+        <IoTimeOutline className="text-brand-tan animate-pulse" size={60} />
+        <h1 className="text-3xl font-serif font-bold text-brand-forest">
           Order Received — Pending Confirmation
         </h1>
-        <p className="text-xs text-brand-charcoal/60 uppercase tracking-widest font-bold">
+        <p className="text-xs text-brand-forest/60 uppercase tracking-widest font-bold">
           Order Number: {order.orderNumber}
         </p>
       </div>
 
       {/* Workflow Explanation details */}
-      <div className="bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft text-left flex flex-col gap-5 mb-8">
+      <div className="bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft text-left flex flex-col gap-5 mb-8">
         <div className="flex items-start gap-4">
-          <IoMailOutline className="text-brand-gold mt-1 flex-shrink-0" size={20} />
+          <IoMailOutline className="text-brand-tan mt-1 flex-shrink-0" size={20} />
           <div>
-            <h3 className="font-bold text-sm text-brand-charcoal">Admin Notification Triggered</h3>
-            <p className="text-xs text-brand-charcoal/65 mt-1 leading-relaxed">
+            <h3 className="font-bold text-sm text-brand-forest">Admin Notification Triggered</h3>
+            <p className="text-xs text-brand-forest/65 mt-1 leading-relaxed">
               We have sent an immediate review notification to the boutique owner. The order is stored as **Pending Confirmation** and is not yet final.
             </p>
           </div>
         </div>
 
         <div className="flex items-start gap-4">
-          <IoCheckmarkCircleOutline className="text-brand-gold mt-1 flex-shrink-0" size={20} />
+          <IoCheckmarkCircleOutline className="text-brand-tan mt-1 flex-shrink-0" size={20} />
           <div>
-            <h3 className="font-bold text-sm text-brand-charcoal">Your Confirmation Email</h3>
-            <p className="text-xs text-brand-charcoal/65 mt-1 leading-relaxed">
-              Once approved by the shop team, your order status will update to **Confirmed** and you will receive a summary email at <strong className="text-brand-charcoal">{customerEmail}</strong>.
+            <h3 className="font-bold text-sm text-brand-forest">Your Confirmation Email</h3>
+            <p className="text-xs text-brand-forest/65 mt-1 leading-relaxed">
+              Once approved by the shop team, your order status will update to **Confirmed** and you will receive a summary email at <strong className="text-brand-forest">{customerEmail}</strong>.
             </p>
           </div>
         </div>
       </div>
 
       {/* Invoice Details Table */}
-      <div className="bg-white border border-brand-cream-darker rounded-brand p-6 text-left mb-10">
-        <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal border-b border-brand-cream-darker pb-3 mb-4">
+      <div className="bg-white border border-brand-sand-50-darker rounded-brand p-6 text-left mb-10">
+        <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest border-b border-brand-sand-50-darker pb-3 mb-4">
           Order Summary
         </h3>
 
         <div className="flex flex-col gap-3 mb-4">
           {order.items.map((item, idx) => (
             <div key={idx} className="flex justify-between items-center text-xs">
-              <span className="text-brand-charcoal/70">
+              <span className="text-brand-forest/70">
                 {item.name} ({item.color} / {item.size}) × {item.qty}
               </span>
-              <span className="font-semibold text-brand-charcoal">
+              <span className="font-semibold text-brand-forest">
                 {formatCurrency(item.price * item.qty)}
               </span>
             </div>
           ))}
         </div>
 
-        <div className="border-t border-brand-cream-darker pt-4 flex justify-between items-center">
-          <span className="text-xs font-bold uppercase tracking-wider text-brand-charcoal">Grand Total</span>
-          <span className="text-lg font-bold text-brand-charcoal">{formatCurrency(order.totalAmount)}</span>
+        <div className="border-t border-brand-sand-50-darker pt-4 flex justify-between items-center">
+          <span className="text-xs font-bold uppercase tracking-wider text-brand-forest">Grand Total</span>
+          <span className="text-lg font-bold text-brand-forest">{formatCurrency(order.totalAmount)}</span>
         </div>
       </div>
 
       <div className="flex flex-col sm:flex-row justify-center gap-4">
         <Link
           to="/shop"
-          className="px-8 py-3.5 bg-brand-charcoal text-white text-xs font-bold uppercase tracking-widest rounded-brand hover:bg-brand-gold hover:text-brand-charcoal transition-all"
+          className="px-8 py-3.5 bg-brand-forest text-white text-xs font-bold uppercase tracking-widest rounded-brand hover:bg-brand-tan hover:text-brand-forest transition-all"
         >
           Continue Shopping
         </Link>
         <Link
           to="/account/orders"
-          className="px-8 py-3.5 border border-brand-charcoal text-brand-charcoal text-xs font-bold uppercase tracking-widest rounded-brand hover:bg-brand-charcoal hover:text-white transition-all"
+          className="px-8 py-3.5 border border-brand-forest text-brand-forest text-xs font-bold uppercase tracking-widest rounded-brand hover:bg-brand-forest hover:text-white transition-all"
         >
           Track My Order
         </Link>

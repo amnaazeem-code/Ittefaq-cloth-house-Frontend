@@ -85,13 +85,13 @@ export const CouponFormPage = () => {
   return (
     <div className="max-w-2xl flex flex-col gap-8 font-sans text-left">
       <div>
-        <h1 className="text-3xl font-serif font-bold text-brand-charcoal">
+        <h1 className="text-3xl font-serif font-bold text-brand-forest">
           {isEditMode ? 'Edit Promo Coupon' : 'Create Promo Coupon'}
         </h1>
-        <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">Specify coupon values & expirations</p>
+        <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">Specify coupon values & expirations</p>
       </div>
 
-      <form onSubmit={handleSubmit} className="flex flex-col gap-6 bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft">
+      <form onSubmit={handleSubmit} className="flex flex-col gap-6 bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft">
         
         <Input
           label="Coupon Code (Unique uppercase string)"
@@ -103,11 +103,11 @@ export const CouponFormPage = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-brand-charcoal/80 uppercase tracking-wider mb-2">Discount Type</label>
+            <label className="block text-xs font-semibold text-brand-forest/80 uppercase tracking-wider mb-2">Discount Type</label>
             <select
               value={discountType}
               onChange={(e) => setDiscountType(e.target.value)}
-              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-brand-charcoal text-sm"
+              className="w-full px-4 py-3 bg-white border border-[#E5E1D8] rounded-brand text-brand-forest text-sm"
             >
               <option value="percentage">Percentage (%)</option>
               <option value="flat">Flat Value (PKR)</option>
@@ -151,12 +151,12 @@ export const CouponFormPage = () => {
         </div>
 
         {/* IsActive toggle */}
-        <label className="flex items-center gap-3 text-xs font-semibold text-brand-charcoal uppercase tracking-wider cursor-pointer">
+        <label className="flex items-center gap-3 text-xs font-semibold text-brand-forest uppercase tracking-wider cursor-pointer">
           <input
             type="checkbox"
             checked={isActive}
             onChange={(e) => setIsActive(e.target.checked)}
-            className="rounded border-[#E5E1D8] text-brand-gold focus:ring-0 w-4 h-4"
+            className="rounded border-[#E5E1D8] text-brand-tan focus:ring-0 w-4 h-4"
           />
           <span>Coupon is Active</span>
         </label>

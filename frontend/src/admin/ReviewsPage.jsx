@@ -52,10 +52,10 @@ export const ReviewsPage = () => {
     <div className="flex flex-col gap-8 font-sans text-left">
       
       {/* Header */}
-      <div className="flex justify-between items-center border-b border-brand-cream-darker pb-6">
+      <div className="flex justify-between items-center border-b border-brand-sand-50-darker pb-6">
         <div>
-          <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Reviews Moderation</h1>
-          <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">Approve or reject customer comments</p>
+          <h1 className="text-3xl font-serif font-bold text-brand-forest">Reviews Moderation</h1>
+          <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">Approve or reject customer comments</p>
         </div>
       </div>
 
@@ -68,11 +68,11 @@ export const ReviewsPage = () => {
             <div key={rev._id} className="bg-white border border-[#E5E1D8] rounded-brand p-6 shadow-soft flex flex-col gap-3">
               <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-2 text-xs">
                 <div>
-                  <span className="font-bold text-brand-charcoal">{rev.user?.name}</span>
-                  <span className="text-brand-charcoal/55 font-medium ml-2">({rev.user?.email})</span>
-                  <span className="text-brand-charcoal/40 font-semibold ml-2">on product: <strong>{rev.product?.name}</strong></span>
+                  <span className="font-bold text-brand-forest">{rev.user?.name}</span>
+                  <span className="text-brand-forest/55 font-medium ml-2">({rev.user?.email})</span>
+                  <span className="text-brand-forest/40 font-semibold ml-2">on product: <strong>{rev.product?.name}</strong></span>
                 </div>
-                <span className="text-brand-charcoal/40 font-bold uppercase">{new Date(rev.createdAt).toLocaleDateString()}</span>
+                <span className="text-brand-forest/40 font-bold uppercase">{new Date(rev.createdAt).toLocaleDateString()}</span>
               </div>
 
               <div className="flex items-center gap-3">
@@ -87,7 +87,7 @@ export const ReviewsPage = () => {
                 )}
               </div>
 
-              <p className="text-xs text-brand-charcoal/70 leading-relaxed bg-brand-cream/25 p-3 rounded border border-brand-cream-darker mt-1">
+              <p className="text-xs text-brand-forest/70 leading-relaxed bg-brand-sand-50/25 p-3 rounded border border-brand-sand-50-darker mt-1">
                 {rev.comment}
               </p>
 
@@ -111,7 +111,7 @@ export const ReviewsPage = () => {
             </div>
           ))
         ) : (
-          <div className="text-center py-20 bg-white rounded-brand border border-brand-cream-darker text-xs text-brand-charcoal/50">No customer reviews submitted currently.</div>
+          <div className="text-center py-20 bg-white rounded-brand border border-brand-sand-50-darker text-xs text-brand-forest/50">No customer reviews submitted currently.</div>
         )}
       </div>
 

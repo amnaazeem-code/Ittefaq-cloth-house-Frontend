@@ -39,10 +39,10 @@ export const AdminLayout = ({ children }) => {
   ];
 
   return (
-    <div className="min-h-screen bg-brand-cream flex flex-col md:flex-row font-sans text-left">
+    <div className="min-h-screen bg-brand-sand-50 flex flex-col md:flex-row font-sans text-left">
       
       {/* Mobile Top Bar */}
-      <div className="md:hidden bg-brand-charcoal text-white px-4 py-4 flex justify-between items-center shadow-soft">
+      <div className="md:hidden bg-brand-forest text-white px-4 py-4 flex justify-between items-center shadow-soft">
         <span className="font-serif tracking-widest font-bold">ITTEFAQ ADMIN</span>
         <button onClick={() => setMobileOpen(!mobileOpen)} className="text-white">
           <IoMenuOutline size={26} />
@@ -50,7 +50,7 @@ export const AdminLayout = ({ children }) => {
       </div>
 
       {/* Sidebar navigation */}
-      <aside className={`fixed md:sticky top-0 z-30 w-64 h-screen bg-brand-charcoal text-[#CCCCCC] flex flex-col justify-between p-6 transition-all duration-300 md:translate-x-0 ${
+      <aside className={`fixed md:sticky top-0 z-30 w-64 h-screen bg-brand-forest text-[#CCCCCC] flex flex-col justify-between p-6 transition-all duration-300 md:translate-x-0 ${
         mobileOpen ? 'translate-x-0' : '-translate-x-full md:block'
       }`}>
         <div className="flex flex-col gap-8">
@@ -60,7 +60,7 @@ export const AdminLayout = ({ children }) => {
               <span className="font-serif text-lg font-bold tracking-[3px] text-white">
                 ITTEFAQ
               </span>
-              <span className="text-[9px] uppercase tracking-[1px] font-semibold text-brand-gold -mt-0.5">
+              <span className="text-[9px] uppercase tracking-[1px] font-semibold text-brand-tan -mt-0.5">
                 Admin Panel
               </span>
             </Link>
@@ -78,7 +78,7 @@ export const AdminLayout = ({ children }) => {
                 end={link.end}
                 onClick={() => setMobileOpen(false)}
                 className={({ isActive }) => `flex items-center gap-3.5 px-4 py-3.5 rounded-brand hover:bg-[#1E1E1E] hover:text-white transition-colors ${
-                  isActive ? 'bg-[#1E1E1E] text-brand-gold border-r-4 border-brand-gold' : ''
+                  isActive ? 'bg-[#1E1E1E] text-brand-tan border-r-4 border-brand-tan' : ''
                 }`}
               >
                 {link.icon}
@@ -92,10 +92,10 @@ export const AdminLayout = ({ children }) => {
         <div className="border-t border-[#3A3A3A] pt-4 flex flex-col gap-4">
           <div className="text-xs">
             <p className="font-bold text-white line-clamp-1">{user?.name}</p>
-            <p className="text-[10px] text-brand-gold mt-0.5">Role: Administrator</p>
+            <p className="text-[10px] text-brand-tan mt-0.5">Role: Administrator</p>
           </div>
 
-          <Link to="/" className="text-xs font-semibold hover:text-brand-gold flex items-center gap-2">
+          <Link to="/" className="text-xs font-semibold hover:text-brand-tan flex items-center gap-2">
             <IoStorefrontOutline size={16} /> View Storefront
           </Link>
 

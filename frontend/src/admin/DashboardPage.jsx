@@ -40,57 +40,57 @@ export const DashboardPage = () => {
       
       {/* Header */}
       <div>
-        <h1 className="text-3xl font-serif font-bold text-brand-charcoal">Dashboard</h1>
-        <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold mt-1">Overview of boutique transactions & metrics</p>
+        <h1 className="text-3xl font-serif font-bold text-brand-forest">Dashboard</h1>
+        <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold mt-1">Overview of boutique transactions & metrics</p>
       </div>
 
       {/* KPI Cards Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         
         {/* Total Revenue */}
-        <div className="bg-white p-6 rounded-brand border border-brand-cream-darker shadow-soft flex items-center justify-between">
+        <div className="bg-white p-6 rounded-brand border border-brand-sand-50-darker shadow-soft flex items-center justify-between">
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-charcoal/50">Total Revenue</p>
-            <h3 className="text-2xl font-bold text-brand-charcoal mt-1">{formatCurrency(stats?.totalRevenue)}</h3>
+            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-forest/50">Total Revenue</p>
+            <h3 className="text-2xl font-bold text-brand-forest mt-1">{formatCurrency(stats?.totalRevenue)}</h3>
           </div>
-          <div className="p-3 bg-brand-cream-darker text-brand-gold rounded-full">
+          <div className="p-3 bg-brand-sand-50-darker text-brand-tan rounded-full">
             <IoCashOutline size={22} />
           </div>
         </div>
 
         {/* Total Orders */}
-        <div className="bg-white p-6 rounded-brand border border-brand-cream-darker shadow-soft flex items-center justify-between">
+        <div className="bg-white p-6 rounded-brand border border-brand-sand-50-darker shadow-soft flex items-center justify-between">
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-charcoal/50">Total Orders</p>
-            <h3 className="text-2xl font-bold text-brand-charcoal mt-1">{stats?.totalOrders}</h3>
+            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-forest/50">Total Orders</p>
+            <h3 className="text-2xl font-bold text-brand-forest mt-1">{stats?.totalOrders}</h3>
           </div>
-          <div className="p-3 bg-brand-cream-darker text-brand-gold rounded-full">
+          <div className="p-3 bg-brand-sand-50-darker text-brand-tan rounded-full">
             <IoCartOutline size={22} />
           </div>
         </div>
 
         {/* Total Customers */}
-        <div className="bg-white p-6 rounded-brand border border-brand-cream-darker shadow-soft flex items-center justify-between">
+        <div className="bg-white p-6 rounded-brand border border-brand-sand-50-darker shadow-soft flex items-center justify-between">
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-charcoal/50">Total Customers</p>
-            <h3 className="text-2xl font-bold text-brand-charcoal mt-1">{stats?.totalCustomers}</h3>
+            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-forest/50">Total Customers</p>
+            <h3 className="text-2xl font-bold text-brand-forest mt-1">{stats?.totalCustomers}</h3>
           </div>
-          <div className="p-3 bg-brand-cream-darker text-brand-gold rounded-full">
+          <div className="p-3 bg-brand-sand-50-darker text-brand-tan rounded-full">
             <IoPeopleOutline size={22} />
           </div>
         </div>
 
         {/* Low Stock Warning */}
         <div className={`bg-white p-6 rounded-brand border shadow-soft flex items-center justify-between ${
-          stats?.lowStockCount > 0 ? 'border-red-150 bg-red-50/20' : 'border-brand-cream-darker'
+          stats?.lowStockCount > 0 ? 'border-red-150 bg-red-50/20' : 'border-brand-sand-50-darker'
         }`}>
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-charcoal/50">Low Stock Variants</p>
-            <h3 className={`text-2xl font-bold mt-1 ${stats?.lowStockCount > 0 ? 'text-red-600' : 'text-brand-charcoal'}`}>
+            <p className="text-[10px] font-bold uppercase tracking-wider text-brand-forest/50">Low Stock Variants</p>
+            <h3 className={`text-2xl font-bold mt-1 ${stats?.lowStockCount > 0 ? 'text-red-600' : 'text-brand-forest'}`}>
               {stats?.lowStockCount}
             </h3>
           </div>
-          <div className={`p-3 rounded-full ${stats?.lowStockCount > 0 ? 'bg-red-100 text-red-600' : 'bg-brand-cream-darker text-brand-gold'}`}>
+          <div className={`p-3 rounded-full ${stats?.lowStockCount > 0 ? 'bg-red-100 text-red-600' : 'bg-brand-sand-50-darker text-brand-tan'}`}>
             <IoWarningOutline size={22} />
           </div>
         </div>
@@ -98,8 +98,8 @@ export const DashboardPage = () => {
       </div>
 
       {/* Sales Area Chart */}
-      <div className="bg-white border border-brand-cream-darker p-6 rounded-brand shadow-soft">
-        <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal mb-6">Sales Activity (Last 7 Days)</h3>
+      <div className="bg-white border border-brand-sand-50-darker p-6 rounded-brand shadow-soft">
+        <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest mb-6">Sales Activity (Last 7 Days)</h3>
         
         {salesData.length > 0 ? (
           <div className="h-80 w-full text-xs">
@@ -120,7 +120,7 @@ export const DashboardPage = () => {
             </ResponsiveContainer>
           </div>
         ) : (
-          <div className="py-20 text-center text-xs text-brand-charcoal/55">No sales logs found for this week.</div>
+          <div className="py-20 text-center text-xs text-brand-forest/55">No sales logs found for this week.</div>
         )}
       </div>
 
@@ -128,15 +128,15 @@ export const DashboardPage = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         
         {/* Recent orders */}
-        <div className="lg:col-span-8 bg-white border border-brand-cream-darker rounded-brand p-6 shadow-soft">
-          <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal border-b border-brand-cream-darker pb-3 mb-4">
+        <div className="lg:col-span-8 bg-white border border-brand-sand-50-darker rounded-brand p-6 shadow-soft">
+          <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest border-b border-brand-sand-50-darker pb-3 mb-4">
             Recent Orders
           </h3>
 
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left">
               <thead>
-                <tr className="border-b border-brand-cream-darker text-[10px] uppercase font-bold text-brand-charcoal/60">
+                <tr className="border-b border-brand-sand-50-darker text-[10px] uppercase font-bold text-brand-forest/60">
                   <th className="py-2.5">Order ID</th>
                   <th className="py-2.5">Customer</th>
                   <th className="py-2.5">Total</th>
@@ -144,7 +144,7 @@ export const DashboardPage = () => {
                   <th className="py-2.5">Action</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-brand-cream-darker">
+              <tbody className="divide-y divide-brand-sand-50-darker">
                 {stats?.recentOrders?.map((order) => (
                   <tr key={order._id}>
                     <td className="py-3 font-bold">{order.orderNumber}</td>
@@ -152,7 +152,7 @@ export const DashboardPage = () => {
                     <td className="py-3 font-semibold">{formatCurrency(order.totalAmount)}</td>
                     <td className="py-3"><Badge status={order.orderStatus} /></td>
                     <td className="py-3">
-                      <Link to={`/admin/orders/${order._id}`} className="text-brand-gold underline font-bold">
+                      <Link to={`/admin/orders/${order._id}`} className="text-brand-tan underline font-bold">
                         View
                       </Link>
                     </td>
@@ -165,17 +165,17 @@ export const DashboardPage = () => {
 
         {/* Low Stock Alerts */}
         <div className="lg:col-span-4 bg-white border border-[#E5E1D8] rounded-brand p-6 shadow-soft">
-          <h3 className="text-xs font-bold uppercase tracking-widest text-brand-charcoal border-b border-brand-cream-darker pb-3 mb-4">
+          <h3 className="text-xs font-bold uppercase tracking-widest text-brand-forest border-b border-brand-sand-50-darker pb-3 mb-4">
             Low Stock Alerts
           </h3>
           
           <div className="flex flex-col gap-4">
             {stats?.lowStockAlerts && stats.lowStockAlerts.length > 0 ? (
               stats.lowStockAlerts.map((item, idx) => (
-                <div key={idx} className="flex justify-between items-center text-xs border-b border-brand-cream-darker pb-3 last:border-b-0">
+                <div key={idx} className="flex justify-between items-center text-xs border-b border-brand-sand-50-darker pb-3 last:border-b-0">
                   <div>
-                    <p className="font-bold text-brand-charcoal line-clamp-1">{item.name}</p>
-                    <p className="text-[10px] text-brand-charcoal/50 font-bold uppercase mt-0.5">
+                    <p className="font-bold text-brand-forest line-clamp-1">{item.name}</p>
+                    <p className="text-[10px] text-brand-forest/50 font-bold uppercase mt-0.5">
                       Opt: {item.color} / {item.size}
                     </p>
                   </div>
@@ -185,7 +185,7 @@ export const DashboardPage = () => {
                 </div>
               ))
             ) : (
-              <div className="text-center py-10 text-xs text-brand-charcoal/50">All variants are fully stocked.</div>
+              <div className="text-center py-10 text-xs text-brand-forest/50">All variants are fully stocked.</div>
             )}
           </div>
         </div>

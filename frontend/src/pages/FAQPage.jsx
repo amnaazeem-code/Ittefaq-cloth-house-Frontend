@@ -29,23 +29,23 @@ export const FAQPage = () => {
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-16 font-sans text-left">
-      <h1 className="text-3xl font-serif font-bold text-brand-charcoal mb-4 text-center">Frequently Asked Questions</h1>
-      <p className="text-xs text-brand-charcoal/50 uppercase tracking-widest font-bold text-center mb-12">Answers to boutique order and shipping questions</p>
+      <h1 className="text-3xl font-serif font-bold text-brand-forest mb-4 text-center">Frequently Asked Questions</h1>
+      <p className="text-xs text-brand-forest/50 uppercase tracking-widest font-bold text-center mb-12">Answers to boutique order and shipping questions</p>
 
       <div className="flex flex-col gap-4">
         {faqsList.map((faq, idx) => {
           const isOpen = activeIndex === idx;
           return (
-            <div key={idx} className="bg-white border border-brand-cream-darker rounded-brand overflow-hidden shadow-soft">
+            <div key={idx} className="bg-white border border-brand-sand-50-darker rounded-brand overflow-hidden shadow-soft">
               <button
                 onClick={() => toggle(idx)}
-                className="w-full flex justify-between items-center px-6 py-5 font-bold text-sm text-brand-charcoal text-left"
+                className="w-full flex justify-between items-center px-6 py-5 font-bold text-sm text-brand-forest text-left"
               >
                 <span>{faq.q}</span>
                 {isOpen ? <IoRemoveOutline size={18} /> : <IoAddOutline size={18} />}
               </button>
               {isOpen && (
-                <div className="px-6 pb-5 text-xs text-brand-charcoal/70 leading-relaxed border-t border-brand-cream-darker pt-4">
+                <div className="px-6 pb-5 text-xs text-brand-forest/70 leading-relaxed border-t border-brand-sand-50-darker pt-4">
                   {faq.a}
                 </div>
               )}

@@ -19,27 +19,27 @@ export const AccountPage = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 font-sans text-left">
-      <h1 className="text-3xl font-serif font-bold text-brand-charcoal mb-10">My Account</h1>
+      <h1 className="text-3xl font-serif font-bold text-brand-forest mb-10">My Account</h1>
 
       <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
         
         {/* Navigation Sidebar */}
-        <nav className="flex flex-col gap-1 border-r border-brand-cream-darker pr-6 text-sm font-bold uppercase tracking-wider text-brand-charcoal/70">
+        <nav className="flex flex-col gap-1 border-r border-brand-sand-50-darker pr-6 text-sm font-bold uppercase tracking-wider text-brand-forest/70">
           <NavLink
             to="/account/profile"
-            className={({ isActive }) => `px-4 py-3 rounded-brand hover:bg-brand-cream/55 ${isActive ? 'bg-brand-cream text-brand-gold' : ''}`}
+            className={({ isActive }) => `px-4 py-3 rounded-brand hover:bg-brand-sand-50/55 ${isActive ? 'bg-brand-sand-50 text-brand-tan' : ''}`}
           >
             Profile Info
           </NavLink>
           <NavLink
             to="/account/orders"
-            className={({ isActive }) => `px-4 py-3 rounded-brand hover:bg-brand-cream/55 ${isActive ? 'bg-brand-cream text-brand-gold' : ''}`}
+            className={({ isActive }) => `px-4 py-3 rounded-brand hover:bg-brand-sand-50/55 ${isActive ? 'bg-brand-sand-50 text-brand-tan' : ''}`}
           >
             Order History
           </NavLink>
           <NavLink
             to="/account/password"
-            className={({ isActive }) => `px-4 py-3 rounded-brand hover:bg-brand-cream/55 ${isActive ? 'bg-brand-cream text-brand-gold' : ''}`}
+            className={({ isActive }) => `px-4 py-3 rounded-brand hover:bg-brand-sand-50/55 ${isActive ? 'bg-brand-sand-50 text-brand-tan' : ''}`}
           >
             Change Password
           </NavLink>
@@ -48,7 +48,7 @@ export const AccountPage = () => {
               logout();
               navigate('/');
             }}
-            className="px-4 py-3 text-left rounded-brand hover:bg-brand-cream/55 text-red-600 font-bold border-t border-brand-cream-darker mt-4"
+            className="px-4 py-3 text-left rounded-brand hover:bg-brand-sand-50/55 text-red-600 font-bold border-t border-brand-sand-50-darker mt-4"
           >
             Logout
           </button>
@@ -90,8 +90,8 @@ const ProfileInfo = () => {
   };
 
   return (
-    <div className="bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft max-w-xl">
-      <h2 className="text-xl font-serif font-bold text-brand-charcoal mb-6">Profile Settings</h2>
+    <div className="bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft max-w-xl">
+      <h2 className="text-xl font-serif font-bold text-brand-forest mb-6">Profile Settings</h2>
       
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
         <Input
@@ -101,12 +101,12 @@ const ProfileInfo = () => {
           onChange={(e) => setName(e.target.value)}
         />
         <div className="w-full">
-          <label className="block text-xs font-semibold text-brand-charcoal/80 uppercase tracking-wider mb-2">Email Address</label>
+          <label className="block text-xs font-semibold text-brand-forest/80 uppercase tracking-wider mb-2">Email Address</label>
           <input
             type="email"
             value={user?.email || ''}
             disabled
-            className="w-full px-4 py-3 bg-brand-cream border border-[#E5E1D8] rounded-brand text-brand-charcoal/60 text-sm cursor-not-allowed"
+            className="w-full px-4 py-3 bg-brand-sand-50 border border-[#E5E1D8] rounded-brand text-brand-forest/60 text-sm cursor-not-allowed"
           />
         </div>
         <Input
@@ -162,17 +162,17 @@ const OrderHistory = () => {
 
   return (
     <div className="flex flex-col gap-6">
-      <h2 className="text-xl font-serif font-bold text-brand-charcoal mb-2">Order History</h2>
+      <h2 className="text-xl font-serif font-bold text-brand-forest mb-2">Order History</h2>
 
       {orders.length > 0 ? (
         orders.map((order) => (
-          <div key={order._id} className="bg-white border border-brand-cream-darker rounded-brand p-6 shadow-soft">
-            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-brand-cream-darker pb-4 mb-4">
+          <div key={order._id} className="bg-white border border-brand-sand-50-darker rounded-brand p-6 shadow-soft">
+            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-brand-sand-50-darker pb-4 mb-4">
               <div>
-                <p className="text-xs font-bold text-brand-charcoal uppercase tracking-wider">
+                <p className="text-xs font-bold text-brand-forest uppercase tracking-wider">
                   Order ID: {order.orderNumber}
                 </p>
-                <p className="text-[10px] text-brand-charcoal/50 font-bold uppercase mt-1">
+                <p className="text-[10px] text-brand-forest/50 font-bold uppercase mt-1">
                   Placed: {new Date(order.createdAt).toLocaleDateString()}
                 </p>
               </div>
@@ -194,23 +194,23 @@ const OrderHistory = () => {
               {order.items.map((item, idx) => (
                 <div key={idx} className="flex justify-between items-center text-xs">
                   <div>
-                    <span className="font-bold text-brand-charcoal">{item.name}</span>
-                    <span className="text-brand-charcoal/50 ml-2">({item.color} / {item.size}) × {item.qty}</span>
+                    <span className="font-bold text-brand-forest">{item.name}</span>
+                    <span className="text-brand-forest/50 ml-2">({item.color} / {item.size}) × {item.qty}</span>
                   </div>
                   <span className="font-semibold">{formatCurrency(item.price * item.qty)}</span>
                 </div>
               ))}
             </div>
 
-            <div className="border-t border-brand-cream-darker pt-4 mt-4 flex justify-between items-center text-xs">
-              <span className="text-brand-charcoal/60">Grand Total</span>
-              <span className="font-bold text-brand-charcoal text-sm">{formatCurrency(order.totalAmount)}</span>
+            <div className="border-t border-brand-sand-50-darker pt-4 mt-4 flex justify-between items-center text-xs">
+              <span className="text-brand-forest/60">Grand Total</span>
+              <span className="font-bold text-brand-forest text-sm">{formatCurrency(order.totalAmount)}</span>
             </div>
           </div>
         ))
       ) : (
-        <div className="text-center py-12 bg-white rounded-brand border border-brand-cream-darker">
-          <p className="text-xs text-brand-charcoal/50">You haven&apos;t placed any orders yet.</p>
+        <div className="text-center py-12 bg-white rounded-brand border border-brand-sand-50-darker">
+          <p className="text-xs text-brand-forest/50">You haven&apos;t placed any orders yet.</p>
         </div>
       )}
     </div>
@@ -245,8 +245,8 @@ const ChangePassword = () => {
   };
 
   return (
-    <div className="bg-white border border-brand-cream-darker p-8 rounded-brand shadow-soft max-w-xl">
-      <h2 className="text-xl font-serif font-bold text-brand-charcoal mb-6">Change Password</h2>
+    <div className="bg-white border border-brand-sand-50-darker p-8 rounded-brand shadow-soft max-w-xl">
+      <h2 className="text-xl font-serif font-bold text-brand-forest mb-6">Change Password</h2>
 
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
         <Input
